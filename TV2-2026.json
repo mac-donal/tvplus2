@@ -801,12 +801,6 @@
         }
       },
       {
-        "name": "Canal Ocho San Juan",
-        "url": "sxXEGQzshLzQJ3R1CX75CNWeU1oR5BjG3rtoMJt/TZhsClNDxH25tv5R/FTyPHxDK/b0xH8XowyTPzV7+5iPWoQVsdo9ZexKVGJlHK8p7kI=",
-        "type": "HLS",
-        "icono": "https://upload.wikimedia.org/wikipedia/commons/5/58/Canal_Ocho_San_Juan_(Logo_2015).png"
-      },
-      {
         "name": "El Siete TV",
         "url": "T+L/7ugnmxaunQyNfF2DdaKrqv5HAtt0B1Nj1Azdjaz7nTlEcoqwd6TQpqz48MMrDNLxWIye8NMaf4aF3ajzuJrVkN8aWAUcGhdlpBPMv5UWFOfIeL56963G28d/6JvyQU2u4Bjcr9c4Ge4U73y4xw==",
         "type": "HLS",
@@ -4397,11 +4391,16 @@
         "webview": true
       },
       {
-        "name": "DAZN LaLiga 2 🇪🇸 ",
-        "url": "52RYA+OcMVol26xKYVWUrxZcMmCS2Hotbwf8wJAAFDeaPNEYjhjdLnLnUIIEhG94QPyHweqUnKo7FBUAXtVVGdDB8lI3Bu0pRE+bUSGrKVwp01MW7wI9Y4LpXef5y4CDy6kRnYqQJnVVBGEs/O/tJw==",
-        "type": "CLEARKEY",
-        "drm_license_uri": "iKtjjlgpCglW+jCHoNHfRQL5UymkosF0qinOotW4XvmfStSvdmVKfLCrD8LoxQ/rRzZSwcV+qKkJ/TrlEg8+UA==",
-        "icono": "https://i.ibb.co/6JvQMZHd/images.png"
+        "name": "lpf",
+        "url": "http://cdn.tvar.io/lpf2.m3u8",
+        "type": "HLS",
+        "icono": "https://luzutv.com.ar/wp-content/uploads/2024/08/logo-luzu-2025.png",
+        "headers": {
+          "Origin": "https://www.lpfplay.com",
+          "Referer": "https://www.lpfplay.com/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
+          "xauthorization": "fMHPeKl5/tf8LDlBXjz5Pg=="
+        }
       },
       {
         "name": "DAZN LaLiga 1 🇪🇸",
