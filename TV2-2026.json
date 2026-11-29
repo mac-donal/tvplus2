@@ -8,19 +8,7 @@
         "type": "HLS",
         "icono": "https://luzutv.com.ar/wp-content/uploads/2024/08/logo-luzu-2025.png"
       },
-      {
-        "name": "EL DESTAPE",
-        "url": "http://smt-usr-edge01.sensa.com.ar/bpk-tv/ElDestape/default/index.mpd",
-        "type": "CLEARKEY",
-        "icono": "https://i.ibb.co/yFbrg0L/eldestape.png",
-        "drm_license_uri": "kid:rwVmxQ5zPDEb36ZzapXOUA,k:5N_RKZMJezw1rUdWLWG0zg",
-        "headers": {
-          "Origin": "https://player.sensa.com.ar",
-          "Referer": "https://player.sensa.com.ar/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:157.0) Gecko/20100101 Firefox/157.0"
-        }
-      },
-      {  
+      { 
         "name": "PERFIL TV",
         "url": "8ZJw0UUv0Xe/ExtodpANulyaILLTimdJ6W8JBI2S22CS7v2cqmY2XdndF9DuaR/0OZbziikZC3Fj0FXq4399qkhnAJlC+5clagOx48lpU17Jt/dfLeWA9CB1T5+MT7YG",
         "type": "HLS",
@@ -4401,18 +4389,6 @@
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZzXKNg5d7lbuEkfX1HstIfnjLzz--2o5LEg&s",
         "type": "WEBVIEW",
         "webview": true
-      },
-      {
-        "name": "lpf",
-        "url": "http://cdn.tvar.io/lpf2.m3u8",
-        "type": "HLS",
-        "icono": "https://luzutv.com.ar/wp-content/uploads/2024/08/logo-luzu-2025.png",
-        "headers": {
-          "Origin": "https://www.lpfplay.com",
-          "Referer": "https://www.lpfplay.com/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
-          "xauthorization": "fMHPeKl5/tf8LDlBXjz5Pg=="
-        }
       },
       {
         "name": "DAZN LaLiga 1 🇪🇸",
