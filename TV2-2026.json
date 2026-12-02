@@ -43,7 +43,7 @@
         "url": "https://cdn-token.app.flow.com.ar/cdntoken/v2/generator?path=https://chromecast.cvattv.com.ar/live/c6eds/TelefeHD/SA_Live_dash_enc/TelefeHD.mpd",
         "type": "CLEARKEY",
         "icono": "https://i.ibb.co/spF87Ccr/Telefe-nuevo-logo.png",
-        "drm_license_uri": "shupiiBfbGfXoYBZMhG3dvUnevSYqAEwQnxHMGsx+qRtCm6wAbyYhmq21Y1pkZW1piosavCj0SLzZSZfo5RRpQ==",
+        "drm_license_uri": "kid:69d08ad795092fc59dbdfb194424dd92,k:a73948b44e9292eede50c0c654301860",
         "headers": {
           "Origin": "8B9BDeHPlOmiE9s1KUH4eN0KPea0k3SIOgD/yKRAkaM=",
           "Referer": "8B9BDeHPlOmiE9s1KUH4eIOJJCljZ4X36FgHxtEh358=",
