@@ -27,8 +27,8 @@
         }
       },
       {
-        "name": "MIX TV",
-        "url": "https://cdn.cvattv.com.ar/live/c7eds/MixTV/SA_Live_dash_enc/MixTV.mpd",
+        "name": "MIX1 TV",
+        "url": "https://edge-live22-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NDA5NjY2Iiwic2lwIjoiMTkwLjE3NS4xLjQ2IiwicGF0aCI6Ii9saXZlL2M0ZWRzL01peFRWL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9jZG5faWQiOiI3ZDNmMjUzYjVkNjcwZGUxIiwic2Vzc2lvbl9pZCI6ImQyMjQ1NzZhZTc1YTY0Y2E1YmFkYmUyYzJhODhkN2NlLTE3OTYyMzY4NjYtODkyIiwiY2xpZW50X2lkIjoiZmxvdzoxNjU1MjM0LS1mbG93OjE2NTUyMzQ6UCIsImRldmljZV9pZCI6ImQyMjQ1NzZhZTc1YTY0Y2E1YmFkYmUyYzJhODhkN2NlIiwibWF4X3Nlc3Npb25zIjowLCJzZXNzaW9uX2R1cmF0aW9uIjowLCJ1cmwiOiJodHRwczovLzIwMS4yMzUuNjYuMTIyIiwiYXVkIjoiMzUyIiwic291cmNlcyI6Wzg1LDE0NCwyMTAsODYsODhdfQ==.sHWMaCMG6thL4OjtPjIoeFHzL3ZhuaJf5Ooq0UpfNHsGl_mgBd2jC_Wxz9O0jBXygmm2XAZJ8nmf6aeBWK0VXQ==/live/c4eds/MixTV/SA_Live_dash_enc/MixTV.mpd",
         "type": "CLEARKEY",
         "icono": "https://i.ibb.co/Fk9KgMvc/mix-tv.png",
         "drm_license_uri": "XxFd2u8spQwo3W5RnvH8LV7p0TXQnbqwdzfXFFOmrMgmvowiQnglg4JC9CHaa/KigD8Wm+PvDshdmmJSaKSCuQ==",
