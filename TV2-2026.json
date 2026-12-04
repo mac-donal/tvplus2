@@ -51,6 +51,12 @@
         }
       },
       {
+        "name": "Telefe 2",
+        "url": "https://cdn-zapster-ros.trapemn.tv:1936/CD-LATAM/TelefeHD.stream/playlist.m3u8",
+        "type": "HLS",
+        "icono": "https://i.ibb.co/spF87Ccr/Telefe-nuevo-logo.png"
+      },
+      { 
         "name": "El Trece",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCqntaXEVfLvNLG64wlT6NZaJ6sBtXSLBuYF70RwM6CxgcYVE7FklfEzp/8pB1Ah4O",
         "type": "CLEARKEY",
@@ -63,6 +69,12 @@
         }
       },
       {
+        "name": "El Trece 2",
+        "url": "https://cdn-zapster-ros.trapemn.tv:1936/CD-LATAM/ElTreceHD.stream/playlist.m3u8",
+        "type": "HLS",
+        "icono": "https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTUyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1710400201780"
+      },
+      { 
         "name": "America TV",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCu3tUoE4gTfmJVPf5l4x4qin0Rn8fNeOYwARjGWUCAjyRJhjbguBfXL4R/puMcHCP",
         "type": "CLEARKEY",
@@ -1169,6 +1181,12 @@
           "Referer": "gt2xKDxHwc+4dRcXmppx3fJyv27ei6B/9IVMfCglLt8=",
           "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxI1RrmnVU/RoMYwx+W0jaMPuTxUde2JTGmiJaDQJGByAQ=="
         }
+      },
+      {
+        "name": "TYC SPORT (Fan)",
+        "url": "https://streams2.sofast.tv/ptnr-hispasat/title-TYC-SPORTS-LATMA/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/18a85327-6b17-4d41-8c2f-41ff8511c1dd/sofastplayout/2f7c083c-a970-4cd4-a634-0b56fed45495/manifest.m3u8",
+        "type": "HLS",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/5/5e/TyCSp.png"
       },
       {
         "name": "TyC Sports internacional ",
