@@ -1438,14 +1438,14 @@
         }
       },
       {
-        "name": "🟢123CASTIGO 4",
-        "url": "https://liveassets-uvod-live-encoder-assets-1-static-2.encoders.immergo.tv/19fd4096-1244-4096-a61b-95b6687532d0/master-live.m3u8",
+        "name": "🟢CASTIGO 4",
+        "url": "https://vps-68500db1.vps.ovh.ca/hls/evento-720/index.m3u8",
         "type": "HLS",
         "icono": "https://i.ibb.co/jZspmPwp/eventostvplus2.png",
         "headers": {
-          "Origin": "https://www.lpfplay.com",
-          "Referer": "https://www.lpfplay.com/",
-          "User-Agent": "Argentum-LPF/1 (Android)"
+          "Origin": "https://p2p.gia.tv",
+          "Referer": "https://p2p.gia.tv/",
+          "User-Agent": "Mozilla/5.0 (Linux; Android 9; XQ-BE42 Build/PQ3A.190705.01301014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.82 Mobile Safari/537.36"
         }
       },
       {
