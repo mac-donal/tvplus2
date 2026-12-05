@@ -1428,7 +1428,7 @@
       },
       {
         "name": "🟢 CASTIGO 3",
-        "url": "https://5qyeig1tri1h.s3.us-east-1.amazonaws.com/hls/0/stream.m3u8",
+        "url": "http://45.170.130.224:8000/play/a04k/index.m3u8?hls",
         "type": "HLS",
         "icono": "https://i.ibb.co/jZspmPwp/eventostvplus2.png",
         "headers": {
