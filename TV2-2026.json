@@ -8,7 +8,7 @@
         "type": "HLS",
         "icono": "https://luzutv.com.ar/wp-content/uploads/2024/08/logo-luzu-2025.png"
       },
-      { 
+      {
         "name": "PERFIL TV",
         "url": "8ZJw0UUv0Xe/ExtodpANulyaILLTimdJ6W8JBI2S22CS7v2cqmY2XdndF9DuaR/0OZbziikZC3Fj0FXq4399qkhnAJlC+5clagOx48lpU17Jt/dfLeWA9CB1T5+MT7YG",
         "type": "HLS",
@@ -56,7 +56,7 @@
         "type": "HLS",
         "icono": "https://i.ibb.co/spF87Ccr/Telefe-nuevo-logo.png"
       },
-      { 
+      {
         "name": "El Trece",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCqntaXEVfLvNLG64wlT6NZaJ6sBtXSLBuYF70RwM6CxgcYVE7FklfEzp/8pB1Ah4O",
         "type": "CLEARKEY",
@@ -74,7 +74,7 @@
         "type": "HLS",
         "icono": "https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTUyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1710400201780"
       },
-      { 
+      {
         "name": "America TV",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCu3tUoE4gTfmJVPf5l4x4qin0Rn8fNeOYwARjGWUCAjyRJhjbguBfXL4R/puMcHCP",
         "type": "CLEARKEY",
@@ -4396,10 +4396,10 @@
         "icono": "https://tulogo.com/eventos.png"
       },
       {
-        "name": "tes6",
-        "url": "https://embed.saohgdassregions.com/embed2/daznf1.php",
-        "type": "DIRECT",
-        "icono": "https://tulogo.com/eventos.png"
+        "name": "CANAL 8 TUCUMAN",
+        "url": "https://www.youtube.com/watch?v=SeTWBqy85AE",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/2/22/Logo-Canal-8-tucum%C3%A1n.png",
+        "type": "YOUTUBE"
       },
       {
         "name": "Eventos TV Plus 2",
