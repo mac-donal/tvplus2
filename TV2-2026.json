@@ -3040,7 +3040,7 @@
       },
       {
         "name": "C9N",
-        "url": "http://edge-live08-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzYzNjU4Iiwic2lwIjoiMTkwLjE3NS40OC4xOCIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9QbGFjYV9GdXRib2xfUFBWL3ZlcmltYXRyaXhfcm90YXRpbmcvIiwic2Vzc2lvbl9jZG5faWQiOiI2NGYyNzNlN2E1Mzc3MWI0Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cDovLzIwMS4yMzUuNjYuMTE1IiwiYXVkIjoiMzE2Iiwic291cmNlcyI6Wzg1LDE0NCwyMTMsMTQ2LDg4XX0=.beLYhyhlWkJHQ_bE6lBtgd2ZA98ry068elzft4MVl3f1388XvPDCy6hsW0SoO5ZsR6_EDKdD1nVZzFiH7KJXxw==/live/c5eds/C9N_C4/SA_Live_dash_enc/C9N_C4.mpd",
+        "url": "https://chromecast.cvattv.com.ar/live/c5eds/C9N_C4/SA_Live_dash_enc/C9N_C4.mpd?cdntoken=eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJwYXRoIjoiL2xpdmUvYzVlZHMvQzlOX0M0L1NBX0xpdmVfZGFzaF9lbmMvIiwic2lwIjoiMTkwLjE3NS40OC4xOCIsInNlc3Npb25faWQiOiJmYWY3OGRkYjc0MzRkY2ZiMjUyOWFhOTQxZjc3YjBmNS0xNzk2NTkzMjQxLTk2NiIsImRldmljZV9pZCI6ImZhZjc4ZGRiNzQzNGRjZmIyNTI5YWE5NDFmNzdiMGY1IiwiY2xpZW50X2lkIjoiZmxvdzo0NDg0NzY0LS1mbG93OjQ0ODQ3NjQ6UDo4MjYyMTE4IiwiY2kiOiJBUi1CIiwiaWF0IjoxNzk2NTkzMjQxLCJleHAiOjE3OTY1OTMzMDF9.D696aYnzH4X12rN3fef0DjvjJk_hn-xU4V1uuA1LXHQ4bLukOhZepVw_cuoeSIDWJy-22nAD6cPzrRD49fdmTA",
         "type": "CLEARKEY",
         "drm_license_uri": "kid:7WpMJb42ami5dYokkA_X_A,k:7VIzFrNUzVsbmbP55qma9Q",
         "icono": "https://i.ibb.co/Z6y9wbMT/330x330-logo-grande-C9-N.png",
