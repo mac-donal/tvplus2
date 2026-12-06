@@ -51,6 +51,13 @@
         }
       },
       {
+        "name": "Telefe 2",
+        "url": "https://cdn-zapster-ros.trapemn.tv:1936/CD-LATAM/TelefeHD.stream/playlist.m3u8",
+        "type": "HLS",
+        "icono": "https://i.ibb.co/spF87Ccr/Telefe-nuevo-logo.png"
+      },
+      {
+	  
         "name": "El Trece",
         "url": "http://edge-live08-sl.cvattv.com.ar/tok_eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJleHAiOiIxNzk2NzYzNjU4Iiwic2lwIjoiMTkwLjE3NS40OC4xOCIsInBhdGgiOiIvbGl2ZS9jN2Vkcy9QbGFjYV9GdXRib2xfUFBWL3ZlcmltYXRyaXhfcm90YXRpbmcvIiwic2Vzc2lvbl9jZG5faWQiOiI2NGYyNzNlN2E1Mzc3MWI0Iiwic2Vzc2lvbl9pZCI6IiIsImNsaWVudF9pZCI6IiIsImRldmljZV9pZCI6IiIsIm1heF9zZXNzaW9ucyI6MCwic2Vzc2lvbl9kdXJhdGlvbiI6MCwidXJsIjoiaHR0cDovLzIwMS4yMzUuNjYuMTE1IiwiYXVkIjoiMzE2Iiwic291cmNlcyI6Wzg1LDE0NCwyMTMsMTQ2LDg4XX0=.beLYhyhlWkJHQ_bE6lBtgd2ZA98ry068elzft4MVl3f1388XvPDCy6hsW0SoO5ZsR6_EDKdD1nVZzFiH7KJXxw==/live/c3eds/ArtearHD/SA_Live_dash_enc/ArtearHD.mpd",
         "type": "CLEARKEY",
@@ -60,7 +67,13 @@
           "Origin": "https://portal.app.flow.com.py",
           "Referer": "https://portal.app.flow.com.py/",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
-        }
+	    }
+      },
+      {
+        "name": "El Trece 2",
+        "url": "https://cdn-zapster-ros.trapemn.tv:1936/CD-LATAM/ElTreceHD.stream/playlist.m3u8",
+        "type": "HLS",
+        "icono": "https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTUyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1710400201780"
       },
       {
         "name": "America TV",
