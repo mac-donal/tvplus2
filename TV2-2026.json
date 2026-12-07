@@ -51,12 +51,6 @@
         }
       },
       {
-        "name": "Telefe 2",
-        "url": "stjPzK6UIoq4IZ2NneA9iZCz5i1SDdzskg1rrJtDakSHFlX9xUyrAe7bZjJkzGIVTRo7XHpDR3ESceyDu755sEQVquWonxi9PlKDlBGfAcI=",
-        "type": "HLS",
-        "icono": "https://i.ibb.co/spF87Ccr/Telefe-nuevo-logo.png"
-      },
-      {
         "name": "El Trece",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCqntaXEVfLvNLG64wlT6NZaJ6sBtXSLBuYF70RwM6CxgcYVE7FklfEzp/8pB1Ah4O",
         "type": "CLEARKEY",
@@ -67,12 +61,6 @@
           "Referer": "8B9BDeHPlOmiE9s1KUH4eIOJJCljZ4X36FgHxtEh358=",
           "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxIwk6Bs1KAGvxcYO4E11dpsuTxUde2JTGmiJaDQJGByAQ=="
         }
-      },
-      {
-        "name": "El Trece 2",
-        "url": "stjPzK6UIoq4IZ2NneA9iZCz5i1SDdzskg1rrJtDakSHFlX9xUyrAe7bZjJkzGIVQgi5Zu+3R1AntItNAtGxb1wFiN2CmgO9yLvUJn/w03Q=",
-        "type": "HLS",
-        "icono": "https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTUyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1710400201780"
       },
       {
         "name": "America TV",
