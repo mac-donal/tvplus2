@@ -2811,8 +2811,8 @@
       },
       {
         "name": "LOVE NATURE",
-        "url": "http://cdn.sensa.com.ar/bpk-tv/LoveNature/default/index.mpd",
-        "type": "CLEARKEY",
+        "url": "https://jmp2.uk/plu-5dd85eac039bba0009e86d1d.m3u8",
+        "type": "HLS",
         "icono": "https://i1.wp.com/www.broadbandtvnews.com/wp-content/uploads/2016/02/LoveNature_logo.jpg",
         "drm_license_uri": "kid:6mQ3CE9sBVx8hW+GNh6G+g,k:l5HA5vcrSl6s+L3fpSkCCQ",
         "headers": {
