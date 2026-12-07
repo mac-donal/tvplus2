@@ -1,6 +1,6 @@
 [
   {
-    "name": "🇦🇷 CANALES DE ARGENTINA PLUS📡",
+    "name": "🇦🇷 CANALES DE ARGENTINA PLUS1📡",
     "samples": [
       {
         "name": "LUZU TV",
@@ -821,7 +821,7 @@
         "url": "http://server1matrix.ddns.net/pack/espnpremiumtrhd1.mpd",
         "type": "CLEARKEY",
         "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/250px-ESPN_Premium_logo.svg.png",
-        "drm_license_uri": "kid:IIZXvDaRRXmInQaYCYKvjw,k:9DgjvW2WU7kX9TTMGgrogg",
+        "drm_license_uri": "https://gplayer.online/panel/xxcodesxx/get_key.php?canal=espnpremiumhdtrihd1",
         "headers": {
           "Origin": "https://www.trimi.com.ar",
           "Referer": "https://www.trimi.com.ar/",
@@ -833,7 +833,7 @@
         "url": "http://server1matrix.ddns.net/pack/tntsportshd1tri.mpd",
         "type": "CLEARKEY",
         "icono": "https://static.wikia.nocookie.net/logopedia/images/0/00/TNT_Sports_Logo_%282017%29.png/revision/latest?cb=20180622191406&path-prefix=es",
-        "drm_license_uri": "kid:MwTw-u6VQieebWT0zZ21kw,k:-Gdc0ZnVs6Ic5QDi8mACHw",
+        "drm_license_uri": "https://gplayer.online/panel/xxcodesxx/get_key.php?canal=tntsportshdtrihd1",
         "headers": {
           "Origin": "2diwkV1+Fcu2mIJ7/oOme6Vek8f6FOV8Jj3fpAMgSkg=",
           "Referer": "2diwkV1+Fcu2mIJ7/oOme4Lbwf8OsbW0/gE7433B32g=",
