@@ -1,6 +1,6 @@
 [
   {
-    "name": "🇦🇷 CANALES DE ARGENTINA PLUS1📡",
+    "name": "🇦🇷 CANALES DE ARGENTINA PLUS📡",
     "samples": [
       {
         "name": "LUZU TV",
@@ -823,8 +823,8 @@
         "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/250px-ESPN_Premium_logo.svg.png",
         "drm_license_uri": "kid:IIZXvDaRRXmInQaYCYKvjw,k:9DgjvW2WU7kX9TTMGgrogg",
         "headers": {
-          "Origin": "2diwkV1+Fcu2mIJ7/oOme6Vek8f6FOV8Jj3fpAMgSkg=",
-          "Referer": "2diwkV1+Fcu2mIJ7/oOme4Lbwf8OsbW0/gE7433B32g=",
+          "Origin": "https://www.trimi.com.ar",
+          "Referer": "https://www.trimi.com.ar/",
           "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxJQawsoH/d28ENWY3V0gdA3uTxUde2JTGmiJaDQJGByAQ=="
         }
       },
@@ -846,8 +846,8 @@
         "type": "HLS",
         "icono": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLx5ypJYTfmaRUOjkB-P9b3f3WQrikJRXR9yU1YsdtWZzPEWUIHzMZm8BJhiz_5Dh-pVaJMONH5btvvjUUn6FvQcxZcXc50-K0ohsYCoxVmzZonN4NUh169bZGysKX_sm4hsCMNNTafL49hYtTm953lBuKS5g_mrk_Gvk61erq0c2KLvn6OLe-BKV1Y8FT/s1600/Rosario%20Central%20X%20Boca%20Juniors.png",
         "headers": {
-          "Origin": "HvOeg32+JH6aqP3z1j9Unkk2kgSqElWWh9qQVPydZJo=",
-          "Referer": "HvOeg32+JH6aqP3z1j9UniLK0XA6trlPY6dkmvWQkQA=",
+          "Origin": "https://www.trimi.com.ar",
+          "Referer": "https://www.trimi.com.ar/",
           "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxI1RrmnVU/RoMYwx+W0jaMPuTxUde2JTGmiJaDQJGByAQ=="
         }
       },
