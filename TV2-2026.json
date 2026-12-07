@@ -831,7 +831,7 @@
     "samples": [
       {
         "name": "Rosario Central vs Boca Juniors",
-        "url": "ttps://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=HMPHtBmH7GMPx_JHpRNwP6CuClBVUfhpxVHCVBpPl-4&token_ignore_params=true&token_path=%2Fespnpremium%2F&expires=1796626235/espnpremium/manifest.mpd",
+        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=HMPHtBmH7GMPx_JHpRNwP6CuClBVUfhpxVHCVBpPl-4&token_ignore_params=true&token_path=%2Fespnpremium%2F&expires=1796626235/espnpremium/manifest.mpd",
         "type": "CLEARKEY",
         "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/250px-ESPN_Premium_logo.svg.png",
         "drm_license_uri": "kid:gNu3cU60WzWI08NQT8VEBw,k:iq937TdOASg8X57tX8Cw5Q",
