@@ -998,7 +998,7 @@
       },
       {
         "name": "ESPN Premium",
-        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=bAA9tOzrFEd1Tzj3zxk1O7jVJZzzo0in_2Lw_R81jhY&token_ignore_params=true&token_path=%2Fespnpremium%2F&expires=1789192195/espnpremium/manifest.mpd",
+        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=gYw5n3VeHinD0FCtGnQVhG0IjIiFusml3atg_ME0X6s&token_ignore_params=true&token_path=%2Fespnpremium%2F&expires=1796613216/espnpremium/manifest.mpd",
         "type": "CLEARKEY",
         "icono": "https://static.flow.com.ar/images/3545/CH_LOGO/1000/1000/0/0/92564610073951.png",
         "drm_license_uri": "kid:gNu3cU60WzWI08NQT8VEBw,k:iq937TdOASg8X57tX8Cw5Q",
