@@ -831,7 +831,7 @@
     "samples": [
       {
         "name": "Rosario Central vs Boca Juniors",
-        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=gYw5n3VeHinD0FCtGnQVhG0IjIiFusml3atg_ME0X6s&token_ignore_params=true&token_path=%2Fespnpremium%2F&expires=1796613216/espnpremium/manifest.mpd",
+        "url": "ttps://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=HMPHtBmH7GMPx_JHpRNwP6CuClBVUfhpxVHCVBpPl-4&token_ignore_params=true&token_path=%2Fespnpremium%2F&expires=1796626235/espnpremium/manifest.mpd",
         "type": "CLEARKEY",
         "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/250px-ESPN_Premium_logo.svg.png",
         "drm_license_uri": "kid:gNu3cU60WzWI08NQT8VEBw,k:iq937TdOASg8X57tX8Cw5Q",
@@ -843,7 +843,7 @@
       },
       { 
         "name": "Rosario Central vs Boca Juniors",
-        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=8EqQDp2d3fi0eVeye69FBLkI5wVUA6OBZtAKzhjkPhQ&token_ignore_params=true&token_path=%2Ftntsports%2F&expires=1796613257/tntsports/manifest.mpd",
+        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=WrPgx9O2DLB_429GheMR8dkHLh-EbSWMmIK1-D_xPeE&token_ignore_params=true&token_path=%2Ftntsports%2F&expires=1796626255/tntsports/manifest.mpd",
         "type": "CLEARKEY",
         "icono": "https://static.wikia.nocookie.net/logopedia/images/0/00/TNT_Sports_Logo_%282017%29.png/revision/latest?cb=20180622191406&path-prefix=es",
         "drm_license_uri": "kid:b8RhUvX5X72bXNhspw7IzA,k:khXDFE74hBP4WBltm3kZjw",
