@@ -831,6 +831,18 @@
     "samples": [
       {
         "name": "Rosario Central vs Boca Juniors",
+        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=gYw5n3VeHinD0FCtGnQVhG0IjIiFusml3atg_ME0X6s&token_ignore_params=true&token_path=%2Fespnpremium%2F&expires=1796613216/espnpremium/manifest.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://static.flow.com.ar/images/3545/CH_LOGO/1000/1000/0/0/92564610073951.png",
+        "drm_license_uri": "kid:gNu3cU60WzWI08NQT8VEBw,k:iq937TdOASg8X57tX8Cw5Q",
+        "headers": {
+          "Origin": "https://app.mio.tv",
+          "Referer": "https://app.mio.tv/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
+      },
+      { 
+        "name": "Rosario Central vs Boca Juniors",
         "url": "https://14ha1krwgvb6.s3.us-east-1.amazonaws.com/hls/0/stream.m3u8",
         "type": "HLS",
         "icono": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLx5ypJYTfmaRUOjkB-P9b3f3WQrikJRXR9yU1YsdtWZzPEWUIHzMZm8BJhiz_5Dh-pVaJMONH5btvvjUUn6FvQcxZcXc50-K0ohsYCoxVmzZonN4NUh169bZGysKX_sm4hsCMNNTafL49hYtTm953lBuKS5g_mrk_Gvk61erq0c2KLvn6OLe-BKV1Y8FT/s1600/Rosario%20Central%20X%20Boca%20Juniors.png",
