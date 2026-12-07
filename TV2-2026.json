@@ -1673,10 +1673,10 @@
     "samples": [
       {
         "name": "CAZÉ TV",
-        "url": "http://138.204.86.4:8080/CAZE_TV/playlist.m3u8",
-        "type": "HLS",
-        "drm_license_uri": "kid:UcDvI7Fyl-XAHNfzbdCmzg,k:UBsgnMzTI6wAv1rBW0BstA",
-        "icono": "https://th.bing.com/th/id/R.5c7dd2578e8c6c0fea2800581ac834a9?rik=7hKZA46V1ufGSg&pid=ImgRaw&r=0"
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/iayg0kyrof/out/v1/91dc04907f56415b897faccfa9d252da/cenc.mpd",
+        "type": "CLEARKEY",
+        "drm_license_uri": "kid:EiPVEFOSyr8bucLB/fZTmg,k:NAtAn0uPeKND4DY6eTjfOA",
+        "icono": "https://yt3.googleusercontent.com/R-NJzpNfFCOxdwRZGFsCzCDK4pLDpfU0MN77CYXf8S9UP4YDbA4YgE_1WIshV2zz54A-Bns=s900-c-k-c0x00ffffff-no-rj"
       },
       {
         "name": "SPORTV 1",
