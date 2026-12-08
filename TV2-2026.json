@@ -821,7 +821,7 @@
         "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=MsmRb-GDYNxVKp9pdCwYfkgpYjFcTlIZa5Qrf_jZeXg&token_ignore_params=true&token_path=%2Fcanal8sanjuan%2F&expires=1796787612/canal8sanjuan/manifest.mpd",
         "type": "CLEARKEY",
         "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/250px-ESPN_Premium_logo.svg.png",
-        "drm_license_uri": "http://86.48.28.31/clearkey.php?keyi=27b8ad8bbe295db384d6840401608c4e:666721e9153c48eb78174614177e6850",
+        "drm_license_uri": "http://86.48.28.31/clearkey.php?keyi=d8e21ad120335419ac7c1596216ba4af:5ddd08a7b0d1e593a230eb76660fa5e8",
         "headers": {
           "Origin": "https://app.mio.tv",
           "Referer": "https://app.mio.tv/",
