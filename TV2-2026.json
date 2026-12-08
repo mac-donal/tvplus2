@@ -1,6 +1,6 @@
 [
   {
-    "name": "🇦🇷 CANALES DE ARGENTINA PLUS1📡",
+    "name": "🇦🇷 CANALES DE ARGENTINA PLUS📡",
     "samples": [
       {
         "name": "LUZU TV",
@@ -821,7 +821,7 @@
         "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=MsmRb-GDYNxVKp9pdCwYfkgpYjFcTlIZa5Qrf_jZeXg&token_ignore_params=true&token_path=%2Fcanal8sanjuan%2F&expires=1796787612/canal8sanjuan/manifest.mpd",
         "type": "CLEARKEY",
         "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/250px-ESPN_Premium_logo.svg.png",
-        "drm_license_uri": "kid:41d27ebc4337571d9f382859c1952b0a,k:807b7f992de3b1839463c9916f9321a9,kid:cc32d1446d915c3fbb0e7d4d6020d42d,k:7496a8f7e765c9da92344682e1f08e48,kid:33bbb4751739527c8bdc85a00f164329,k:7162394c340f95a213e3d5ab027e7e33,kid:9b968cd01aca5099af1b635dceffd910,k:f799118258bdc6d1e18963e05ffd92df,kid:f53fa509f00356e2a9ad4d5cdc79bb36,k:d97d7f657b882ab841c8947312dee2a8",
+        "drm_license_uri": "kid:8813afb952505b1e9a04d4842c988ded,k:a3b849adf125195a0403d5ed7cb7a241,kid:3d505fb311ff5debbbc29a9f2405b16d,k:1ff02796a44ea24bdb53ccb0b0f2f633,kid:27b8ad8bbe295db384d6840401608c4e,k:666721e9153c48eb78174614177e6850,kid:d8e21ad120335419ac7c1596216ba4af,k:5ddd08a7b0d1e593a230eb76660fa5e8,kid:c18367f892ad56d0a71a0a54e70316dc,k:2fd44299cf651dd41a375f0afb4ec7d4",
         "headers": {
           "Origin": "https://app.mio.tv",
           "Referer": "https://app.mio.tv/",
