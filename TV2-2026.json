@@ -817,58 +817,6 @@
     "name": "🇦🇷 DEPORTES ARGENTINO ⚽",
     "samples": [
       {
-        "name": "Rosario Central vs Boca Juniors",
-        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=MsmRb-GDYNxVKp9pdCwYfkgpYjFcTlIZa5Qrf_jZeXg&token_ignore_params=true&token_path=%2Fcanal8sanjuan%2F&expires=1796787612/canal8sanjuan/manifest.mpd",
-        "type": "CLEARKEY",
-        "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/250px-ESPN_Premium_logo.svg.png",
-        "drm_license_uri": "http://86.48.28.31/clearkey.php?keyi=d8e21ad120335419ac7c1596216ba4af:5ddd08a7b0d1e593a230eb76660fa5e8",
-        "headers": {
-          "Origin": "https://app.mio.tv",
-          "Referer": "https://app.mio.tv/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
-        }
-      },
-      {
-        "name": "Rosario Central vs Boca Juniors",
-        "url": "http://server1matrix.ddns.net/pack/tntsportshd1tri.mpd",
-        "type": "CLEARKEY",
-        "icono": "https://static.wikia.nocookie.net/logopedia/images/0/00/TNT_Sports_Logo_%282017%29.png/revision/latest?cb=20180622191406&path-prefix=es",
-        "drm_license_uri": "https://gplayer.online/panel/xxcodesxx/get_key.php?canal=tntsportshdtrihd1",
-        "headers": {
-          "Origin": "2diwkV1+Fcu2mIJ7/oOme6Vek8f6FOV8Jj3fpAMgSkg=",
-          "Referer": "2diwkV1+Fcu2mIJ7/oOme4Lbwf8OsbW0/gE7433B32g=",
-          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxJQawsoH/d28ENWY3V0gdA3uTxUde2JTGmiJaDQJGByAQ=="
-        }
-      },
-      {
-        "name": "Rosario Central vs Boca Juniors",
-        "url": "HXfpugEpa+sIeylYvT354ZCaiAlXnmMiej7YWGAJgXZJXziwwt429XMI0XA05YZ+KVSGh7cfyRRkU9CrByLwJ4NARVoQWmbbLUeFMmgHLa8=",
-        "type": "HLS",
-        "icono": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLx5ypJYTfmaRUOjkB-P9b3f3WQrikJRXR9yU1YsdtWZzPEWUIHzMZm8BJhiz_5Dh-pVaJMONH5btvvjUUn6FvQcxZcXc50-K0ohsYCoxVmzZonN4NUh169bZGysKX_sm4hsCMNNTafL49hYtTm953lBuKS5g_mrk_Gvk61erq0c2KLvn6OLe-BKV1Y8FT/s1600/Rosario%20Central%20X%20Boca%20Juniors.png",
-        "headers": {
-          "Origin": "https://www.trimi.com.ar",
-          "Referer": "https://www.trimi.com.ar/",
-          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxI1RrmnVU/RoMYwx+W0jaMPuTxUde2JTGmiJaDQJGByAQ=="
-        }
-      },
-      {
-        "name": "Rosario Central vs Boca Juniors",
-        "url": "VHE2/RE070Xnw2LLmo/ofwHZNIlDubN18I54O2P8BR6FOKrT6BJDShUDgSu/3JI+",
-        "type": "HLS",
-        "icono": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLx5ypJYTfmaRUOjkB-P9b3f3WQrikJRXR9yU1YsdtWZzPEWUIHzMZm8BJhiz_5Dh-pVaJMONH5btvvjUUn6FvQcxZcXc50-K0ohsYCoxVmzZonN4NUh169bZGysKX_sm4hsCMNNTafL49hYtTm953lBuKS5g_mrk_Gvk61erq0c2KLvn6OLe-BKV1Y8FT/s1600/Rosario%20Central%20X%20Boca%20Juniors.png",
-        "headers": {
-          "Origin": "n37WwbMplJf3eLXJnfvTLRm+zAP5x5OMpPhWGeqROyM=",
-          "Referer": "n37WwbMplJf3eLXJnfvTLWg2Qkhcq51aaUi5yy+Cyl4=",
-          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxI1RrmnVU/RoMYwx+W0jaMPuTxUde2JTGmiJaDQJGByAQ=="
-        }
-      },
-      {
-        "name": "Rosario Central vs Boca Juniors",
-        "url": "2ZqcMgifZHO9FnZkx29T1mNwq1CSEcKQRWjHnZU6xAvElPiUOTyAdzsuMSkoz/MPf7NSvN+lYTC3oqgACRyTwXESiB8y8jg3qo2GvpDhiEqG8SbII/tIKR0U1f6TrogaKogW80VVOUUCVu6qnv8kpyIg3LjwjXxDMQuR6R4DogOyqUdyZR93XzJWWeCQ2II1MTZUM5KbvqME4gRdNGt9QVRHxZLLaFkTBaVl0zrX+uTrJ9SC2MDEtBu8h4vWY8ZfOnp7yfIUWGz2XCWzYkIVeBCd7vIo88f0btrnSTAJDFshkoVA36s7cMO7Pp199nEPPT2mLa+FaXBw2+B756G4TzVYQihrOu7JdwSX9W47Urr748+II4UHFqVpZCi6KOSshDOe+Upby1ka7RFe9jMLjPH6cUrPNKgWF72BAYBuve3KsilKxQz8Orno9SBGPhIODl1erBsNlkvxfZiVbR95kTKhiB8eoKIeIfqEKwiCZh1R+Sal6MeY+FvngRCZYoYJ",
-        "type": "HLS",
-        "icono": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLx5ypJYTfmaRUOjkB-P9b3f3WQrikJRXR9yU1YsdtWZzPEWUIHzMZm8BJhiz_5Dh-pVaJMONH5btvvjUUn6FvQcxZcXc50-K0ohsYCoxVmzZonN4NUh169bZGysKX_sm4hsCMNNTafL49hYtTm953lBuKS5g_mrk_Gvk61erq0c2KLvn6OLe-BKV1Y8FT/s1600/Rosario%20Central%20X%20Boca%20Juniors.png"
-      },
-      {
         "name": "EVENTOS AR",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCfgoPWv9LSxozY55EdfaKtCWHDBDNYtNyFPlZOkSuQ7P9dpCl/botAn+AUFm/1fOy",
         "type": "CLEARKEY",
@@ -1009,7 +957,7 @@
       },
       {
         "name": "ESPN Premium",
-        "url": "gELfsRnjKUc0IQNwvbnNduga3DDj9PtWdcyHWVj91DLsc3F4zbN0IGzV6FiMCTfnt1F1VNlnLlz5j/rc0X0fA/fcDI9xva2OxCxZAioGQneRcnEGYbVqMDkGF6EmDs5DSVsZvS3bxqu1ryIQV/7uQ37tjZVs/j4re/Imd++s7LymiV4vsPTAE6Nr+DVNBaWRKh3L3RbgRaWQYxriI8pj0jIRozyq+8EzT1Dk7o9UGb4fz1l24CJGW0YTj5Xl9/nzk0QK2BTTj7qww1GCljjLU3kY27Jlkn+tN4ZrMU+VT4s=",
+        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=pxwvtqtIsqtTEDzJKNPMffA482Gk6o-b9MccTFmcZw0&token_ignore_params=true&token_path=%2Fespnpremium%2F&expires=1796789258/espnpremium/manifest.mpd",
         "type": "CLEARKEY",
         "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/250px-ESPN_Premium_logo.svg.png",
         "drm_license_uri": "mff1Zngt2KA80xfBu0HRUlzcmbZAakd0ywj0/Feq7zfw57A1DR8xzp8fcmC2aqmPC518+eFt8u8mvTtfulgNxA==",
