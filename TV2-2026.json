@@ -818,14 +818,14 @@
     "samples": [
       {
         "name": "Rosario Central vs Boca Juniors",
-        "url": "http://server1matrix.ddns.net/pack/espnpremiumtrhd1.mpd",
+        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=MsmRb-GDYNxVKp9pdCwYfkgpYjFcTlIZa5Qrf_jZeXg&token_ignore_params=true&token_path=%2Fcanal8sanjuan%2F&expires=1796787612/canal8sanjuan/manifest.mpd",
         "type": "CLEARKEY",
         "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/250px-ESPN_Premium_logo.svg.png",
-        "drm_license_uri": "https://gplayer.online/panel/xxcodesxx/get_key.php?canal=espnpremiumhdtrihd1",
+        "drm_license_uri": "kid:41d27ebc4337571d9f382859c1952b0a,k:807b7f992de3b1839463c9916f9321a9,kid:cc32d1446d915c3fbb0e7d4d6020d42d,k:7496a8f7e765c9da92344682e1f08e48,kid:33bbb4751739527c8bdc85a00f164329,k:7162394c340f95a213e3d5ab027e7e33,kid:9b968cd01aca5099af1b635dceffd910,k:f799118258bdc6d1e18963e05ffd92df,kid:f53fa509f00356e2a9ad4d5cdc79bb36,k:d97d7f657b882ab841c8947312dee2a8",
         "headers": {
-          "Origin": "https://www.trimi.com.ar",
-          "Referer": "https://www.trimi.com.ar/",
-          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxJQawsoH/d28ENWY3V0gdA3uTxUde2JTGmiJaDQJGByAQ=="
+          "Origin": "https://app.mio.tv",
+          "Referer": "https://app.mio.tv/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
         }
       },
       {
