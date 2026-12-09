@@ -4399,15 +4399,159 @@
         "webview": true
       },
       {
-        "name": "La Nacion+",
-        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=qnEU0_coOWKYFvjUOfR994xae_kDOp5FDCnSpOEtj-U&token_ignore_params=true&token_path=%2Fa24%2F&expires=1796857398/a24/manifest.mpd",
+        "name": "Telefe",
+        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=HNVWIE2sYNC9hOmBYKa30ea7h0EI4vziZq4odLOi1ow&token_ignore_params=true&token_path=%2Ftelefe%2F&expires=1796854265/telefe/manifest.mpd",
         "type": "CLEARKEY",
-        "icono": "https://i.ibb.co/xSv4MBKr/NXKF436-PYFDRLJJB77-LJU7-JVQA.png",
-        "drm_license_uri": "http://86.48.28.31/clearkey.php?keyi=bad8c40d48585c1593612ffa4e73f09a:c7232578e0d2f587c01750dd8bb3c265",
+        "icono": "https://i.ibb.co/spF87Ccr/Telefe-nuevo-logo.png",
+        "drm_license_uri": "kid:VfpnziVHUVOPFDyjPVr79Q,k:vN8GRBcDB7wFfbNdiWBtHg",
         "headers": {
           "Origin": "https://app.mio.tv",
           "Referer": "https://app.mio.tv/",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
+      },
+      {
+        "name": "El Trece",
+        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=yHA4EniY5A3jtq3BxASsilh2Mjul7yPOy3MFss7v5Z8&token_ignore_params=true&token_path=%2Feltrece%2F&expires=1796854913/eltrece/manifest.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTUyX2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1710400201780",
+        "drm_license_uri": "kid:GGP6fYXmWFGHpEtlEquLDg,k:Rt--dBJjnJOlCRdmdwVY1A",
+        "headers": {
+          "Origin": "https://app.mio.tv",
+          "Referer": "https://app.mio.tv/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
+      },
+      {
+        "name": "America TV",
+        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=KgCdFectwo5Bu3MyhjN7Hfrf1-MxgCWzUF4WzUL9ApU&token_ignore_params=true&token_path=%2Famerica%2F&expires=1796855442/america/manifest.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://i.ibb.co/m5L7rSqf/Am-rica-TV-Nuevo-logo-Junio-2020.png",
+        "drm_license_uri": "kid:O6r72i7UVuSuyv8uqzb8zg,k:wR6OVF3iaPbOf8gr2QTbUQ",
+        "headers": {
+          "Origin": "https://app.mio.tv",
+          "Referer": "https://app.mio.tv/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
+      },
+      {
+        "name": "El Nueve",
+        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=KgCdFectwo5Bu3MyhjN7Hfrf1-MxgCWzUF4WzUL9ApU&token_ignore_params=true&token_path=%2Famerica%2F&expires=1796855442/america/manifest.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://i.ibb.co/6RrJVHmX/345-3453836-ar-canal-9-el-nueve-el-nueve-logo.png",
+        "drm_license_uri": "kid:ep-6bZSGX220RPphPT1YrA,k:-jv4_49bDt-OB_ObDyRD6A",
+        "headers": {
+          "Origin": "https://app.mio.tv",
+          "Referer": "https://app.mio.tv/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
+      },
+      {
+        "name": "TV Publica",
+        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=FKvitcqXFKvwiZQT_ulGADtOpnoPRXlPTFtyA2CIHDg&token_ignore_params=true&token_path=%2Ftvpublica%2F&expires=1796856389/tvpublica/manifest.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://i.ibb.co/6cvkTygb/Televisi-n-P-blica-Argentina-2021.png",
+        "drm_license_uri": "kid:wW36UK2NXJGbT9GzBCXTUA,k:xMARJbdpkJ7EIjf3FdXdSA",
+        "headers": {
+          "Origin": "https://app.mio.tv",
+          "Referer": "https://app.mio.tv/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
+      },
+      {
+        "name": "La Nacion+",
+        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=Wwt44vubm-dv1Hrmp0DekH2OQaR148q7i9gCgcfiQ08&token_ignore_params=true&token_path=%2Flanacion%2F&expires=1796856694/lanacion/manifest.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://i.ibb.co/xSv4MBKr/NXKF436-PYFDRLJJB77-LJU7-JVQA.png",
+        "drm_license_uri": "kid:lN1wiYwyXP-vLETwCpdgvQ,k:WdLzTmikTfZDCagZ1JmZkg",
+        "headers": {
+          "Origin": "https://app.mio.tv",
+          "Referer": "https://app.mio.tv/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
+      },
+      {
+        "name": "Cronica TV",
+        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=GkqQs52GbaXWiKdpKKEOL0x_qhRcB5O3osI-FWr9rTM&token_ignore_params=true&token_path=%2Fcronicatv%2F&expires=1796856891/cronicatv/manifest.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://i.ibb.co/DHhzqNrr/unnamed.png",
+        "drm_license_uri": "kid:dSkrE4_zXhCTd2M5OAUXww,k:hB7OrRr-9g2AjYlYB3vREg",
+        "headers": {
+          "Origin": "https://app.mio.tv",
+          "Referer": "https://app.mio.tv/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
+      },
+      {
+        "name": "A24",
+        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=qnEU0_coOWKYFvjUOfR994xae_kDOp5FDCnSpOEtj-U&token_ignore_params=true&token_path=%2Fa24%2F&expires=1796857398/a24/manifest.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://i.ibb.co/WWfTn7M9/LnXQkIU.png",
+        "drm_license_uri": "kid:utjEDUhYXBWTYS_6TnPwmg,k:xyMleODS9YfAF1Ddi7PCZQ",
+        "headers": {
+          "Origin": "https://app.mio.tv",
+          "Referer": "https://app.mio.tv/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
+      },
+      {
+        "name": "Canal 26",
+        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=86bupA9Sl6kO6x6Hi7DhveywBc2xGMoznoj3dGJBDkk&token_ignore_params=true&token_path=%2F26tv%2F&expires=1796857625/26tv/manifest.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/8/8c/LogoCanal26.png",
+        "drm_license_uri": "kid:Sgt06pydWBa0SB3aHCIi4g,k:NgChqB7F7sXJe4RF_C_fuA",
+        "headers": {
+          "Origin": "https://app.mio.tv",
+          "Referer": "https://app.mio.tv/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
+      },
+      {
+        "name": "Canal IP",
+        "url": "https://cdn-flow-balancer.app.flow.com.ar/live/c7eds/Investigacion_Periodistica/SA_Live_dash_enc/Investigacion_Periodistica.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://i.ibb.co/NKxWFcF/IP-removebg-preview.png",
+        "drm_license_uri": "kid:cj2NkY1hzuH3COyEm2SYog,k:tLSM_Mwc3cxzvHp99Gy1MQ",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+        }
+      },
+      {
+        "name": "Net TV",
+        "url": "https://cdn-flow-balancer.app.flow.com.ar/live/c6eds/Net_TV/SA_Live_dash_enc/Net_TV.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://media.canalnet.tv/2018/08/N-600x720.png",
+        "drm_license_uri": "kid:QoA_2MLP-Dv8oOZJMcQtKw,k:coyq4pToZLZqq-dTxy3wXg",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+        }
+      },
+      {
+        "name": "TN Noticias",
+        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=EUhju9ImyZzAJ0Ck3b7qfAF77FcMFGmipFNEhBENRaQ&token_ignore_params=true&token_path=%2Ftn%2F&expires=1796858120/tn/manifest.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://i.ibb.co/dsvcQTLn/todo-noticias-logo-png-seeklogo-462511.png",
+        "drm_license_uri": "kid:m5aM0BrKUJmvG2Ndzv_ZEA,k:95kRgli9xtHhiWPgX_2S3w",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+        }
+      },
+      {
+        "name": "C5N",
+        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=j4lDmLW3vIwNUQqCFxv49gRYAopyGLNEo7ED-B6D-Xo&token_ignore_params=true&token_path=%2Fc5n%2F&expires=1796858305/c5n/manifest.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://i.ibb.co/p6GQ3L3m/68747470733a2f2f692e696d6775722e636f6d2f453370616d41352e706e67.png",
+        "drm_license_uri": "kid:QEEYiOQHUpOIjt_tRf0u4w,k:IrxgMj1u7vRj_qMSsZCLkQ",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
         }
       },
       {
