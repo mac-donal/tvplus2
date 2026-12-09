@@ -4400,10 +4400,10 @@
       },
       {
         "name": "Telefe",
-        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=yHA4EniY5A3jtq3BxASsilh2Mjul7yPOy3MFss7v5Z8&token_ignore_params=true&token_path=%2Feltrece%2F&expires=1796854913/eltrece/manifest.mpd",
+        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=KgCdFectwo5Bu3MyhjN7Hfrf1-MxgCWzUF4WzUL9ApU&token_ignore_params=true&token_path=%2Famerica%2F&expires=1796855442/america/manifest.mpd",
         "type": "CLEARKEY",
         "icono": "https://i.ibb.co/spF87Ccr/Telefe-nuevo-logo.png",
-        "drm_license_uri": "http://86.48.28.31/clearkey.php?keyi=1863fa7d85e6585187a44b6512ab8b0e:46dfbe7412639c93a5091766770558d4",
+        "drm_license_uri": "http://86.48.28.31/clearkey.php?keyi=3baafbda2ed456e4aecaff2eab36fcce:c11e8e545de268f6ce7fc82bd904db51",
         "headers": {
           "Origin": "https://app.mio.tv",
           "Referer": "https://app.mio.tv/",
