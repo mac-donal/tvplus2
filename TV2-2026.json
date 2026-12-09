@@ -4400,7 +4400,7 @@
       },
       {
         "name": "Telefe",
-        "url": "https://chromecast.cvattv.com.ar/live/c6eds/TelefeHD/SA_Live_dash_enc/TelefeHD.mpd",
+        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=HNVWIE2sYNC9hOmBYKa30ea7h0EI4vziZq4odLOi1ow&token_ignore_params=true&token_path=%2Ftelefe%2F&expires=1796854265/telefe/manifest.mpd",
         "type": "CLEARKEY",
         "icono": "https://i.ibb.co/spF87Ccr/Telefe-nuevo-logo.png",
         "drm_license_uri": "http://86.48.28.31/clearkey.php?keyi=55fa67ce254751538f143ca33d5afbf5:bcdf0644170307bc057db35d89606d1e",
