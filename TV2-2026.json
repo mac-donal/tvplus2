@@ -4399,6 +4399,18 @@
         "webview": true
       },
       {
+        "name": "Telefe",
+        "url": "https://chromecast.cvattv.com.ar/live/c6eds/TelefeHD/SA_Live_dash_enc/TelefeHD.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://i.ibb.co/spF87Ccr/Telefe-nuevo-logo.png",
+        "drm_license_uri": "http://86.48.28.31/clearkey.php?keyi=55fa67ce254751538f143ca33d5afbf5:bcdf0644170307bc057db35d89606d1e",
+        "headers": {
+          "Origin": "https://app.mio.tv",
+          "Referer": "https://app.mio.tv/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
+      },
+      {
         "name": "DAZN LaLiga 1 🇪🇸",
         "url": "52RYA+OcMVol26xKYVWUrxZcMmCS2Hotbwf8wJAAFDeaPNEYjhjdLnLnUIIEhG94QPyHweqUnKo7FBUAXtVVGZb7GN8Y9q5Pl9AXCmbbQmEp01MW7wI9Y4LpXef5y4CDy6kRnYqQJnVVBGEs/O/tJw==",
         "type": "CLEARKEY",
