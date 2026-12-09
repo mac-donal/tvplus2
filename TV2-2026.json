@@ -4399,11 +4399,11 @@
         "webview": true
       },
       {
-        "name": "TV PUBLICA",
-        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=FKvitcqXFKvwiZQT_ulGADtOpnoPRXlPTFtyA2CIHDg&token_ignore_params=true&token_path=%2Ftvpublica%2F&expires=1796856389/tvpublica/manifest.mpd",
+        "name": "La Nacion+",
+        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=Wwt44vubm-dv1Hrmp0DekH2OQaR148q7i9gCgcfiQ08&token_ignore_params=true&token_path=%2Flanacion%2F&expires=1796856694/lanacion/manifest.mpd",
         "type": "CLEARKEY",
-        "icono": "https://i.ibb.co/spF87Ccr/Telefe-nuevo-logo.png",
-        "drm_license_uri": "http://86.48.28.31/clearkey.php?keyi=c16dfa50ad8d5c919b4fd1b30425d350:c4c01125b769909ec42237f715d5dd48",
+        "icono": "https://i.ibb.co/xSv4MBKr/NXKF436-PYFDRLJJB77-LJU7-JVQA.png",
+        "drm_license_uri": "kid:lN1wiYwyXP-vLETwCpdgvQ,k:WdLzTmikTfZDCagZ1JmZkg",
         "headers": {
           "Origin": "https://app.mio.tv",
           "Referer": "https://app.mio.tv/",
