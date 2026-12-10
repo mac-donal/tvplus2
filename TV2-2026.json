@@ -4399,14 +4399,14 @@
         "webview": true
       },
       {
-        "name": "C5N",
-        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=YGUd-PTXHoKH-3jZt2qPeFaIN2SJVW8uji06P5lejGM&token_ignore_params=true&token_path=%2Fc5n%2F&expires=1796859817/c5n/manifest.mpd",
+        "name": "123",
+        "url": "http://190.183.61.121/sensa/STUDIO_UNIVERSAL.mpd",
         "type": "CLEARKEY",
         "icono": "https://i.ibb.co/p6GQ3L3m/68747470733a2f2f692e696d6775722e636f6d2f453370616d41352e706e67.png",
-        "drm_license_uri": "kid:QEEYiOQHUpOIjt_tRf0u4w,k:IrxgMj1u7vRj_qMSsZCLkQ",
+        "drm_license_uri": "https://gplayer.online/panel/xxcodesxx/get_key.php?canal=studiouniversalnuevo",
         "headers": {
-          "Origin": "https://app.mio.tv",
-          "Referer": "https://app.mio.tv/",
+          "Origin": "https://webclient.ctcplus.com.ar",
+          "Referer": "https://player.sensa.com.ar/",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
         }
       },
