@@ -4400,13 +4400,13 @@
       },
       {
         "name": "123",
-        "url": "http://190.183.61.121/sensa/STUDIO_UNIVERSAL.mpd",
+        "url": "https://arlocallivechannelsdash.clarovideo.com/Content/DASH_DASH_FK/Live/Channel(C5N)/master.mpd?ip=190.175.25.202&exp=1797103376&hmac=25103cc3e14d9f1a67bef7f896846fca93db8923",
         "type": "CLEARKEY",
         "icono": "https://i.ibb.co/p6GQ3L3m/68747470733a2f2f692e696d6775722e636f6d2f453370616d41352e706e67.png",
         "drm_license_uri": "https://gplayer.online/panel/xxcodesxx/get_key.php?canal=studiouniversalnuevo",
         "headers": {
-          "Origin": "https://webclient.ctcplus.com.ar",
-          "Referer": "https://player.sensa.com.ar/",
+          "Origin": "https://www.clarovideo.com",
+          "Referer": "https://www.clarovideo.com/",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
         }
       },
