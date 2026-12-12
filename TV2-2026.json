@@ -817,6 +817,30 @@
     "name": "🇦🇷 DEPORTES ARGENTINO ⚽",
     "samples": [
       {
+        "name": "Rosario Central vs River Plate",
+        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=EaWWFrQswXQD0u9azLEfu1qeEaH5-SsiXwkf-R4_BbQ&token_ignore_params=true&token_path=%2Ftntsports%2F&expires=1797125308/tntsports/manifest.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://static.wikia.nocookie.net/logopedia/images/0/00/TNT_Sports_Logo_%282017%29.png/revision/latest?cb=20180622191406&path-prefix=es",
+        "drm_license_uri": "kid:b8RhUvX5X72bXNhspw7IzA,k:khXDFE74hBP4WBltm3kZjw",
+        "headers": {
+          "Origin": "https://app.mio.tv",
+          "Referer": "https://app.mio.tv/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+      }
+      },
+      {
+        "name": "Rosario Central vs River Plate",
+        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=Z2MsfZNhGmLVx5WhBoL7W5Oqf6eYMJ3GDWA1LK4pgE8&token_ignore_params=true&token_path=%2Fespnpremium%2F&expires=1797125342/espnpremium/manifest.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/250px-ESPN_Premium_logo.svg.png",
+        "drm_license_uri": "kid:gNu3cU60WzWI08NQT8VEBw,k:iq937TdOASg8X57tX8Cw5Q",
+        "headers": {
+          "Origin": "https://app.mio.tv",
+          "Referer": "https://app.mio.tv/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
+        }
+      },
+      { 
         "name": "EVENTOS AR",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCfgoPWv9LSxozY55EdfaKtCWHDBDNYtNyFPlZOkSuQ7P9dpCl/botAn+AUFm/1fOy",
         "type": "CLEARKEY",
