@@ -854,6 +854,18 @@
         }
       },
       {
+        "name": "ESPN",
+        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=6fqTV_ABUbRr_s3o2H_xAO8aG7SdYXRZ1MxF8Cam1wo&token_ignore_params=true&token_path=%2Fespn1%2F&expires=1797133557/espn1/manifest.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://static.flow.com.ar/images/8458/CH_LOGO/60/40/0/0/71306601073528.png",
+        "drm_license_uri": "o8gaSefSKVAxVBA89wz847Doh+5OM1lp7lEmokmdqG3mEbI2VLew5grFzH4JENiM5ZDYjdLT/eGzrldsAwsRfA==",
+        "headers": {
+          "Origin": "2diwkV1+Fcu2mIJ7/oOme6Vek8f6FOV8Jj3fpAMgSkg=",
+          "Referer": "2diwkV1+Fcu2mIJ7/oOme4Lbwf8OsbW0/gE7433B32g=",
+          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxJQawsoH/d28ENWY3V0gdA3uTxUde2JTGmiJaDQJGByAQ=="
+        }
+      },
+      {
         "name": "EVENTOS AR",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCfgoPWv9LSxozY55EdfaKtCWHDBDNYtNyFPlZOkSuQ7P9dpCl/botAn+AUFm/1fOy",
         "type": "CLEARKEY",
@@ -1054,7 +1066,7 @@
       },
       {
         "name": "ESPN",
-        "url": "gELfsRnjKUc0IQNwvbnNduga3DDj9PtWdcyHWVj91DLbD0bNRz3do+7R+FqOzqTwt1F1VNlnLlz5j/rc0X0fA7Dak/Vfic+QTOMuKtt7A3FnrnKV4HU9NQqMR3mJ3qwDHtbVhCfwIVz0hGTHN12KXYPP92Zn5J9LAQBfl42N+iqmiV4vsPTAE6Nr+DVNBaWRKh3L3RbgRaWQYxriI8pj0p8Ig48J7OAAVwldb4gfO8tAz/W9udG520zfCcpn0GV+BOXh7RY5XvIOkUAB9n6pww==",
+        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=6fqTV_ABUbRr_s3o2H_xAO8aG7SdYXRZ1MxF8Cam1wo&token_ignore_params=true&token_path=%2Fespn1%2F&expires=1797133557/espn1/manifest.mpd",
         "type": "CLEARKEY",
         "icono": "https://static.flow.com.ar/images/8458/CH_LOGO/60/40/0/0/71306601073528.png",
         "drm_license_uri": "o8gaSefSKVAxVBA89wz847Doh+5OM1lp7lEmokmdqG3mEbI2VLew5grFzH4JENiM5ZDYjdLT/eGzrldsAwsRfA==",
