@@ -841,7 +841,20 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/133.0.0.0 Safari/537.36"
         }
       },
-      { 
+      {
+        "dtv": 1,
+        "name": "Rosario Central vs River Plate OPC 3",
+        "url": "ajcqM77rbgCeU7ES1xOFupgnfXhHsXrTv54Y8p+SOb4st6avd4LY+6NHOFMmQ1P/eaa+XH/k2F0wjU7aZkaeGHkY27Jlkn+tN4ZrMU+VT4s=",
+        "type": "CLEARKEY",
+        "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/250px-ESPN_Premium_logo.svg.png",
+        "drm_license_uri": "I2BLyQmCIdoHIUG51his5hINS2kogo4lkJ+083JfTEkzS4zugso23CCBx4WGHi5T4EfFAjqp7mKaqX/PRHvi8w==",
+        "headers": {
+          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxJmo8565b4sx5iGX0OtEOR3uTxUde2JTGmiJaDQJGByAQ==",
+          "Origin": "MuJxd5klPcZog4I76Iy4Q0yfjdhkm2m4zivoXkSnPDg=",
+          "Referer": "MuJxd5klPcZog4I76Iy4Q5MqnQ7c/nWYgd0/TjVFwpw="
+        }
+      },
+      {
         "name": "EVENTOS AR",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCfgoPWv9LSxozY55EdfaKtCWHDBDNYtNyFPlZOkSuQ7P9dpCl/botAn+AUFm/1fOy",
         "type": "CLEARKEY",
