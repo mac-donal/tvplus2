@@ -817,10 +817,10 @@
     "name": "🇦🇷 DEPORTES ARGENTINO ⚽",
     "samples": [
       {
-        "name": "Rosario Central vs River Plate",
-        "url": "gELfsRnjKUc0IQNwvbnNduga3DDj9PtWdcyHWVj91DLbD0bNRz3do+7R+FqOzqTwt1F1VNlnLlz5j/rc0X0fA+/xQlq441dG0zB31QdZj6e8h6OP+2ZPNzxd0yruxEAQgX4c7PId+XV7XPJWgZp7Pl58/Po1yu1Qq7G2uKg/Wt2miV4vsPTAE6Nr+DVNBaWRKh3L3RbgRaWQYxriI8pj0jqOn369A4ozZlO9iT6X2s3XbH7yZXuqGodPaoHWkn0D6OKUr+QpHa4e8HDPKlZDHH3UkMYTF6lq84/XyfsQWDM=",
-        "type": "CLEARKEY",
-        "icono": "https://static.wikia.nocookie.net/logopedia/images/0/00/TNT_Sports_Logo_%282017%29.png/revision/latest?cb=20180622191406&path-prefix=es",
+        "name": "Final - Primera Nacional - 5ta División: Acassuso vs. Colón de Colonia Caroya",
+        "url": "https://x.com/i/live-studio#https://prod-fastly-p.video.pscp.tv/Transcoding/v1/hls/JxCO_G4imHs2B161KBeucw/non_transcode/pdxa/x-media-live-stream-pdxa/tw_dynamic_hlsproducer.m3u8?type=live",
+        "type": "HLS",
+        "icono": "https://insight-images-do.immergo.tv/resize?url=https://lpf-aws.vod.immergo.tv/uploaded/bd616a8a-5b9c-43a8-ae87-d2a2b9e8051d.jpeg",
         "drm_license_uri": "3wjcC/ZGrpVyDDQnatx0NSFsYLaXbJj1Cs5p6PWTHpOny3w8YmkzXnqt1XdOB+Ig4nC/g6dpQWx5h9+A50gI6A==",
         "headers": {
           "Origin": "2diwkV1+Fcu2mIJ7/oOme6Vek8f6FOV8Jj3fpAMgSkg=",
