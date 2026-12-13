@@ -819,7 +819,7 @@
     "samples": [
       {
         "name": "Rosario Central vs River Plate",
-        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=EaWWFrQswXQD0u9azLEfu1qeEaH5-SsiXwkf-R4_BbQ&token_ignore_params=true&token_path=%2Ftntsports%2F&expires=1797125308/tntsports/manifest.mpd",
+        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=NcYa72c6avj_Xf2PxAGt1bbCxA7UZtJ58CDWsvnsdYw&token_ignore_params=true&token_path=%2Ftntsports%2F&expires=1797147740/tntsports/manifest.mpd",
         "type": "CLEARKEY",
         "icono": "https://static.wikia.nocookie.net/logopedia/images/0/00/TNT_Sports_Logo_%282017%29.png/revision/latest?cb=20180622191406&path-prefix=es",
         "drm_license_uri": "kid:b8RhUvX5X72bXNhspw7IzA,k:khXDFE74hBP4WBltm3kZjw",
@@ -831,7 +831,7 @@
       },
       {
         "name": "Rosario Central vs River Plate",
-        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=Z2MsfZNhGmLVx5WhBoL7W5Oqf6eYMJ3GDWA1LK4pgE8&token_ignore_params=true&token_path=%2Fespnpremium%2F&expires=1797125342/espnpremium/manifest.mpd",
+        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=SNFkK7CftvACbS3KbauVP-f9xtmITQbzWjzSjOmgrYM&token_ignore_params=true&token_path=%2Fespnpremium%2F&expires=1797147781/espnpremium/manifest.mpd",
         "type": "CLEARKEY",
         "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/250px-ESPN_Premium_logo.svg.png",
         "drm_license_uri": "kid:gNu3cU60WzWI08NQT8VEBw,k:iq937TdOASg8X57tX8Cw5Q",
@@ -958,7 +958,7 @@
       },
       {
         "name": "TNT Sports 2",
-        "url": "gELfsRnjKUc0IQNwvbnNduga3DDj9PtWdcyHWVj91DLbD0bNRz3do+7R+FqOzqTwt1F1VNlnLlz5j/rc0X0fAw/pOehP7ywyb8cr9yMntERrWn9N9Pf0sBNHPaTnwzntWUIhAxrTtBhCsOoYjr+QkJsq/rpycFqW7HLKBBYuIp2miV4vsPTAE6Nr+DVNBaWRKh3L3RbgRaWQYxriI8pj0jqOn369A4ozZlO9iT6X2s1351YE9giCccVt9ywMlldU6OKUr+QpHa4e8HDPKlZDHH3UkMYTF6lq84/XyfsQWDM=",
+        "url": "https://362a33c2a385d7d1e52d89d1606ecad3a7b53802.cdn.broadpeak.io/bcdn_token=NcYa72c6avj_Xf2PxAGt1bbCxA7UZtJ58CDWsvnsdYw&token_ignore_params=true&token_path=%2Ftntsports%2F&expires=1797147740/tntsports/manifest.mpd",
         "type": "CLEARKEY",
         "icono": "https://static.wikia.nocookie.net/logopedia/images/0/00/TNT_Sports_Logo_%282017%29.png/revision/latest?cb=20180622191406&path-prefix=es",
         "drm_license_uri": "3wjcC/ZGrpVyDDQnatx0NSFsYLaXbJj1Cs5p6PWTHpOny3w8YmkzXnqt1XdOB+Ig4nC/g6dpQWx5h9+A50gI6A==",
@@ -982,7 +982,7 @@
       },
       {
         "name": "ESPN Premium",
-        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=pxwvtqtIsqtTEDzJKNPMffA482Gk6o-b9MccTFmcZw0&token_ignore_params=true&token_path=%2Fespnpremium%2F&expires=1796789258/espnpremium/manifest.mpd",
+        "url": "https://362a33c2a385d7d1e52d89d16d6db901a224f189.cdn.broadpeak.io/bcdn_token=SNFkK7CftvACbS3KbauVP-f9xtmITQbzWjzSjOmgrYM&token_ignore_params=true&token_path=%2Fespnpremium%2F&expires=1797147781/espnpremium/manifest.mpd",
         "type": "CLEARKEY",
         "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/250px-ESPN_Premium_logo.svg.png",
         "drm_license_uri": "mff1Zngt2KA80xfBu0HRUlzcmbZAakd0ywj0/Feq7zfw57A1DR8xzp8fcmC2aqmPC518+eFt8u8mvTtfulgNxA==",
