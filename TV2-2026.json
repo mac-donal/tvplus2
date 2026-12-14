@@ -817,43 +817,6 @@
     "name": "🇦🇷 DEPORTES ARGENTINO ⚽",
     "samples": [
       {
-        "name": "Final - Primera Nacional - 5ta División: Acassuso vs. Colón de Colonia Caroya",
-        "url": "http://restreamlatam.online/v3x@tv2026/14FSDFF85S1FED58/1163546.m3u8",
-        "type": "HLS",
-        "icono": "https://insight-images-do.immergo.tv/resize?url=https://lpf-aws.vod.immergo.tv/uploaded/bd616a8a-5b9c-43a8-ae87-d2a2b9e8051d.jpeg",
-        "drm_license_uri": "3wjcC/ZGrpVyDDQnatx0NSFsYLaXbJj1Cs5p6PWTHpOny3w8YmkzXnqt1XdOB+Ig4nC/g6dpQWx5h9+A50gI6A==",
-        "headers": {
-          "Origin": "2diwkV1+Fcu2mIJ7/oOme6Vek8f6FOV8Jj3fpAMgSkg=",
-          "Referer": "2diwkV1+Fcu2mIJ7/oOme4Lbwf8OsbW0/gE7433B32g=",
-          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxJQawsoH/d28ENWY3V0gdA3uTxUde2JTGmiJaDQJGByAQ=="
-        }
-      },
-      {
-        "name": "Rosario Central vs River Plate",
-        "url": "gELfsRnjKUc0IQNwvbnNduga3DDj9PtWdcyHWVj91DLsc3F4zbN0IGzV6FiMCTfnt1F1VNlnLlz5j/rc0X0fA3DCFC0gcpbjNWWlg9ejxKroDHTH34IRcoyVhb3te04pSM/euN2af0vHrksVSsYt6o4SwDeWeqWX0F/cSkMI1camiV4vsPTAE6Nr+DVNBaWRKh3L3RbgRaWQYxriI8pj0jIRozyq+8EzT1Dk7o9UGb4Iw8If0QfudtMPxCSHPATCuCQ3pQXAKupY9dPDqUDue3kY27Jlkn+tN4ZrMU+VT4s=",
-        "type": "CLEARKEY",
-        "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/250px-ESPN_Premium_logo.svg.png",
-        "drm_license_uri": "mff1Zngt2KA80xfBu0HRUlzcmbZAakd0ywj0/Feq7zfw57A1DR8xzp8fcmC2aqmPC518+eFt8u8mvTtfulgNxA==",
-        "headers": {
-          "Origin": "2diwkV1+Fcu2mIJ7/oOme6Vek8f6FOV8Jj3fpAMgSkg=",
-          "Referer": "2diwkV1+Fcu2mIJ7/oOme4Lbwf8OsbW0/gE7433B32g=",
-          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxJQawsoH/d28ENWY3V0gdA3uTxUde2JTGmiJaDQJGByAQ=="
-        }
-      },
-      {
-        "dtv": 1,
-        "name": "Rosario Central vs River Plate OPC 3",
-        "url": "ajcqM77rbgCeU7ES1xOFupgnfXhHsXrTv54Y8p+SOb4st6avd4LY+6NHOFMmQ1P/eaa+XH/k2F0wjU7aZkaeGHkY27Jlkn+tN4ZrMU+VT4s=",
-        "type": "CLEARKEY",
-        "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/250px-ESPN_Premium_logo.svg.png",
-        "drm_license_uri": "I2BLyQmCIdoHIUG51his5hINS2kogo4lkJ+083JfTEkzS4zugso23CCBx4WGHi5T4EfFAjqp7mKaqX/PRHvi8w==",
-        "headers": {
-          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxJmo8565b4sx5iGX0OtEOR3uTxUde2JTGmiJaDQJGByAQ==",
-          "Origin": "MuJxd5klPcZog4I76Iy4Q0yfjdhkm2m4zivoXkSnPDg=",
-          "Referer": "MuJxd5klPcZog4I76Iy4Q5MqnQ7c/nWYgd0/TjVFwpw="
-        }
-      },
-      {
         "name": "EVENTOS AR",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCfgoPWv9LSxozY55EdfaKtCWHDBDNYtNyFPlZOkSuQ7P9dpCl/botAn+AUFm/1fOy",
         "type": "CLEARKEY",
@@ -1050,6 +1013,19 @@
           "Origin": "8B9BDeHPlOmiE9s1KUH4eN0KPea0k3SIOgD/yKRAkaM=",
           "Referer": "/HXjH/A35K6km7Dp/0va7saJnKGVyGTde9kSxOUotnI=",
           "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxIwk6Bs1KAGvxcYO4E11dpsuTxUde2JTGmiJaDQJGByAQ=="
+        }
+      },
+      {
+        "dtv": 1,
+        "name": "ESPN COLOMBIA",
+        "url": "ajcqM77rbgCeU7ES1xOFupgnfXhHsXrTv54Y8p+SOb4st6avd4LY+6NHOFMmQ1P/eaa+XH/k2F0wjU7aZkaeGHkY27Jlkn+tN4ZrMU+VT4s=",
+        "type": "CLEARKEY",
+        "icono": "hhttps://static.flow.com.ar/images/8458/CH_LOGO/60/40/0/0/71306601073528.png",
+        "drm_license_uri": "I2BLyQmCIdoHIUG51his5hINS2kogo4lkJ+083JfTEkzS4zugso23CCBx4WGHi5T4EfFAjqp7mKaqX/PRHvi8w==",
+        "headers": {
+          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxJmo8565b4sx5iGX0OtEOR3uTxUde2JTGmiJaDQJGByAQ==",
+          "Origin": "MuJxd5klPcZog4I76Iy4Q0yfjdhkm2m4zivoXkSnPDg=",
+          "Referer": "MuJxd5klPcZog4I76Iy4Q5MqnQ7c/nWYgd0/TjVFwpw="
         }
       },
       {
