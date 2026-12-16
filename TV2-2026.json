@@ -4540,22 +4540,17 @@
         "webview": true
       },
       {
-        "name": "123",
-        "url": "/eQ5V8s79qu9lsVikvILvVYtmHpvHw09jCj96/ch56Jkv+k001vynMIcorRSANwGsL5/EZ1oVO5un7ljrmLGXiFVTPHBeme9EmbBMxbKvbnPVx1sbU/5GSHqqDylWCSrifNFy17mIDKp884jMqzc1KRPBa4y4DHEjzxFvCcpaq4jl4IjaVvPI2mqKJxv2Gq1IWWLiKKbrzIBu4dKzfZrSr5A20PDI7W0i60klt3RH0g=",
-        "type": "CLEARKEY",
-        "icono": "https://i.ibb.co/p6GQ3L3m/68747470733a2f2f692e696d6775722e636f6d2f453370616d41352e706e67.png",
-        "drm_license_uri": "Nwg8prx8yp9/yKH9iCtDU8BKyjvHTtMKE6vfCC4M4lPYKUIRk/0/OLUdtizwDZE0bgolq4rHLABLgbcbzMBRBdgc1WSn1BYU1UGsxZ3y+sw=",
-        "headers": {
-          "Origin": "h5/5ptw3DyqJGpHrEJGNky//ZkPA4DRAlOCZDkYxIKQ=",
-          "Referer": "h5/5ptw3DyqJGpHrEJGNkzYDIr+YKrIA8YYif5Lxu2I=",
-          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxJQawsoH/d28ENWY3V0gdA3uTxUde2JTGmiJaDQJGByAQ=="
-        }
-      },
-      {
-        "name": "TES",
+        "name": "TES1",
         "url": "https://a201aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/pybcooahnm/out/v1/d5a5fd1cd9074da3b20ebdf8ebfaecb6/cenc.mpd",
         "type": "CLEARKEY",
         "drm_license_uri": "kid:RA31pfdzDGTwBe7JsSqbUg,k:3K0ItxTiRvksuXSPni5-Hg",
+        "icono": "https://i.ibb.co/SX5B3hHf/DAZN-LALIGA-2024-logo-svg-1.webp"
+      },
+      {
+        "name": "TES2",
+        "url": "https://cdnjktcyber05.transvision.co.id/riutx01-439abf566997b187117993103dfd8508/dash/SEJPIEhpdHM/manifest.mpd",
+        "type": "CLEARKEY",
+        "drm_license_uri": "kid:b_ucU68oT9WQIX7eHrp2Xg,k:Sr8f0m6MRaW2uuYM9v_CuQ",
         "icono": "https://i.ibb.co/SX5B3hHf/DAZN-LALIGA-2024-logo-svg-1.webp"
       }
     ]
