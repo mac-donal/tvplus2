@@ -1,6 +1,6 @@
 [
   {
-    "name": "🇦🇷 CANALES DE ARGENTINA PLUS📡",
+    "name": "🇦🇷 CANALES DE ARGENTINA PLUS1📡",
     "samples": [
       {
         "name": "LUZU TV",
@@ -816,12 +816,6 @@
         "url": "uEe83ZSwPvW4dB2p5awEBq6NYw5majWXVZO+LsMBz7veFAhN9Ouco0K+te1aplHiQPWfKaBuP5j+mU6w2OjPrw==",
         "type": "HLS",
         "icono": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Canal_Ocho_San_Juan_%28Logo_2018%29.png"
-      },
-      {
-        "name": "Telesol",
-        "url": "kMhxnYJzIZZCBaLwmn+9+yYY46ZIzhPzWGv1ZYMpDmN4wgoIbgRIZJ2O71QjEKYMg0BFWhBaZtstR4UyaActrw==",
-        "type": "HLS",
-        "icono": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Telesol_San_Juan_%28Logo_2020%29.png"
       }
     ]
   },
@@ -935,13 +929,8 @@
         "name": "NBA OPC 2",
         "url": "GGdWt+LZT1BER1Ph+qdMJAXrWIrDy9C9tY4bSP9AM+C2FY1/MzTUsaVgU3YO2I9RipH/LhfCkOdBpNmKYIjd9spChPos8P0CGT84+HcCfdpovzHIAfB9Jluw4Nch3sbv+pgKSUGL6yN8r/eXb56OMOhMYK/B4EDOlrjQgT5hI1qBu7CCLydzauT9tuxOQ9O9uepJeaDFLtd46JLEaFVPCnevrwWkcwaDGwl0ecU5s4M=",
         "type": "CLEARKEY",
-        "icono": "https://i.ibb.co/MDtRPXSZ/nba.png",
-        "drm_license_uri": "y0LZxoJdbENJCuznGr9USA2b2hrnWXIYlz6Qu2/GqIn4Qt2llt/o8XYXALzUgLWjPw1UUZnYLD37WiJpQ++cUQ==",
-        "headers": {
-          "Origin": "8B9BDeHPlOmiE9s1KUH4eABnihlhTPtQNHw/SpPwVks=",
-          "Referer": "8B9BDeHPlOmiE9s1KUH4eCSAxXjSX2EFIJDtJqMgUME=",
-          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxIwk6Bs1KAGvxcYO4E11dpsuTxUde2JTGmiJaDQJGByAQ=="
-        }
+        "drm_license_uri": "y0LZxoJdbENJCuznGr9USE5lBKkubZGGffIwEL59U6aMBXDGzS90O0q2p3ah9OhwPMzZEkAGVNcMEeMac9Z1cg==",
+        "icono": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/1280px-NBA_TV.svg.png"
       },
       {
         "name": "TNT Sports",
