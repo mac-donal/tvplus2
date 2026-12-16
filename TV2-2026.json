@@ -1,6 +1,6 @@
 [
   {
-    "name": "🇦🇷 CANALES DE ARGENTINA PLUStv📡",
+    "name": "🇦🇷 CANALES DE ARGENTINA PLUStv2📡",
     "samples": [
       {
         "name": "LUZU TV",
@@ -345,7 +345,7 @@
     "samples": [
       {
         "name": "RETROX TV",
-        "url": "8uvEG2L2lQyg74SokAUlAUFxEcwvBfv6c1O1ocu1aK59DtBph4e91yll1oTOOX473fCfhL4qwbgsgi6H5/9kOg==",
+        "url": "T10UifOW/T8ZVcepJRjF5qJkHWooR5LHzqXvSDr0bzO5OE1u/fm24QKesLDvrwh68L5JwsI7XTEwf+ALON/5Snhu1mqeQPfqbBcW1bauqdY=",
         "type": "HLS",
         "icono": "https://image.roku.com/developer_channels/prod/5b825016d98fbf3adca1d997e5ee15a003421d1100416a179469dd91f8caa308.png",
         "headers": {
@@ -810,6 +810,18 @@
           "Referer": "KYBM/rwbCv8Tc17Ne7iPWy/D47r+701/MZvSut0iyQk=",
           "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxI1RrmnVU/RoMYwx+W0jaMPuTxUde2JTGmiJaDQJGByAQ=="
         }
+      },
+      {
+        "name": "8 San juan",
+        "url": "uEe83ZSwPvW4dB2p5awEBq6NYw5majWXVZO+LsMBz7veFAhN9Ouco0K+te1aplHiQPWfKaBuP5j+mU6w2OjPrw==",
+        "type": "HLS",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Canal_Ocho_San_Juan_%28Logo_2018%29.png"
+      },
+      {
+        "name": "Telesol",
+        "url": "kMhxnYJzIZZCBaLwmn+9+yYY46ZIzhPzWGv1ZYMpDmN4wgoIbgRIZJ2O71QjEKYMg0BFWhBaZtstR4UyaActrw==",
+        "type": "HLS",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Telesol_San_Juan_%28Logo_2020%29.png"
       }
     ]
   },
@@ -920,6 +932,18 @@
         }
       },
       {
+        "name": "NBA OPC 2",
+        "url": "GGdWt+LZT1BER1Ph+qdMJAXrWIrDy9C9tY4bSP9AM+C2FY1/MzTUsaVgU3YO2I9RipH/LhfCkOdBpNmKYIjd9spChPos8P0CGT84+HcCfdpovzHIAfB9Jluw4Nch3sbv+pgKSUGL6yN8r/eXb56OMOhMYK/B4EDOlrjQgT5hI1qBu7CCLydzauT9tuxOQ9O9uepJeaDFLtd46JLEaFVPCnevrwWkcwaDGwl0ecU5s4M=",
+        "type": "CLEARKEY",
+        "icono": "https://i.ibb.co/MDtRPXSZ/nba.png",
+        "drm_license_uri": "y0LZxoJdbENJCuznGr9USA2b2hrnWXIYlz6Qu2/GqIn4Qt2llt/o8XYXALzUgLWjPw1UUZnYLD37WiJpQ++cUQ==",
+        "headers": {
+          "Origin": "8B9BDeHPlOmiE9s1KUH4eABnihlhTPtQNHw/SpPwVks=",
+          "Referer": "8B9BDeHPlOmiE9s1KUH4eCSAxXjSX2EFIJDtJqMgUME=",
+          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxIwk6Bs1KAGvxcYO4E11dpsuTxUde2JTGmiJaDQJGByAQ=="
+        }
+      },
+      {
         "name": "TNT Sports",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCdaUIxJ/7GjWMjTwFLUAV87XphcMuPilFzoXFbs5rcHm6vqryy0mEyyNKdQYYQYPM/192JU/TtmqjZ7f0hQgGEg==",
         "type": "CLEARKEY",
@@ -932,7 +956,20 @@
         }
       },
       {
+        "dtv": 1,
         "name": "TNT Sports 2",
+        "url": "kdS9kVxvkB9No3m8wkbbLQb6raol48/gR0lVllq7+RFdvokRJb7ahl/5tYWJIe3TKzk3zMsPoRNvB/6BIpAQicHNaa5qVd5DWtCk/6fjXVU=",
+        "type": "CLEARKEY",
+        "icono": "https://static.wikia.nocookie.net/logopedia/images/0/00/TNT_Sports_Logo_%282017%29.png/revision/latest?cb=20180622191406&path-prefix=es",
+        "drm_license_uri": "GgaC/Wuqx5maFVlfJWaBqmNngtP0ZEggBFAOgHMDMIc1mcYF6ZfWSEUPJLE004OxPw1UUZnYLD37WiJpQ++cUQ==",
+        "headers": {
+          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxJmo8565b4sx5iGX0OtEOR3uTxUde2JTGmiJaDQJGByAQ==",
+          "Origin": "MuJxd5klPcZog4I76Iy4Q0yfjdhkm2m4zivoXkSnPDg=",
+          "Referer": "MuJxd5klPcZog4I76Iy4Q5MqnQ7c/nWYgd0/TjVFwpw="
+        }
+      },
+      {
+        "name": "TNT Sports 3",
         "url": "gELfsRnjKUc0IQNwvbnNduga3DDj9PtWdcyHWVj91DLbD0bNRz3do+7R+FqOzqTwt1F1VNlnLlz5j/rc0X0fA+/xQlq441dG0zB31QdZj6e8h6OP+2ZPNzxd0yruxEAQgX4c7PId+XV7XPJWgZp7Pl58/Po1yu1Qq7G2uKg/Wt2miV4vsPTAE6Nr+DVNBaWRKh3L3RbgRaWQYxriI8pj0jqOn369A4ozZlO9iT6X2s3XbH7yZXuqGodPaoHWkn0D6OKUr+QpHa4e8HDPKlZDHH3UkMYTF6lq84/XyfsQWDM=",
         "type": "CLEARKEY",
         "icono": "https://static.wikia.nocookie.net/logopedia/images/0/00/TNT_Sports_Logo_%282017%29.png/revision/latest?cb=20180622191406&path-prefix=es",
@@ -1007,7 +1044,7 @@
         "name": "ESPN",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCKbUFkohgxmfMnQVcW/cn4I8qoau3nqctLq/BAwnnMZ/a6SrAkslgjRQJ1uLtyykE",
         "type": "CLEARKEY",
-        "icono": "https://static.flow.com.ar/images/8458/CH_LOGO/60/40/0/0/71306601073528.png",
+        "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/1280px-ESPN_wordmark.svg.png",
         "drm_license_uri": "K+xmpe4dWFqPpo0anGh72jUINBU5qW/Fh/nvxT30BN59v3ZLlhAhUaDW8LlwR4kRlsun3KpO6pkITxkWe9eJiA==",
         "headers": {
           "Origin": "8B9BDeHPlOmiE9s1KUH4eN0KPea0k3SIOgD/yKRAkaM=",
@@ -1016,23 +1053,10 @@
         }
       },
       {
-        "dtv": 1,
-        "name": "ESPN COLOMBIA",
-        "url": "ajcqM77rbgCeU7ES1xOFupgnfXhHsXrTv54Y8p+SOb4st6avd4LY+6NHOFMmQ1P/eaa+XH/k2F0wjU7aZkaeGHkY27Jlkn+tN4ZrMU+VT4s=",
-        "type": "CLEARKEY",
-        "icono": "hhttps://static.flow.com.ar/images/8458/CH_LOGO/60/40/0/0/71306601073528.png",
-        "drm_license_uri": "I2BLyQmCIdoHIUG51his5hINS2kogo4lkJ+083JfTEkzS4zugso23CCBx4WGHi5T4EfFAjqp7mKaqX/PRHvi8w==",
-        "headers": {
-          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxJmo8565b4sx5iGX0OtEOR3uTxUde2JTGmiJaDQJGByAQ==",
-          "Origin": "MuJxd5klPcZog4I76Iy4Q0yfjdhkm2m4zivoXkSnPDg=",
-          "Referer": "MuJxd5klPcZog4I76Iy4Q5MqnQ7c/nWYgd0/TjVFwpw="
-        }
-      },
-      {
         "name": "ESPN",
         "url": "gELfsRnjKUc0IQNwvbnNduga3DDj9PtWdcyHWVj91DLbD0bNRz3do+7R+FqOzqTwt1F1VNlnLlz5j/rc0X0fA7Dak/Vfic+QTOMuKtt7A3FnrnKV4HU9NQqMR3mJ3qwDHtbVhCfwIVz0hGTHN12KXYPP92Zn5J9LAQBfl42N+iqmiV4vsPTAE6Nr+DVNBaWRKh3L3RbgRaWQYxriI8pj0p8Ig48J7OAAVwldb4gfO8tAz/W9udG520zfCcpn0GV+BOXh7RY5XvIOkUAB9n6pww==",
         "type": "CLEARKEY",
-        "icono": "https://static.flow.com.ar/images/8458/CH_LOGO/60/40/0/0/71306601073528.png",
+        "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/1280px-ESPN_wordmark.svg.png",
         "drm_license_uri": "o8gaSefSKVAxVBA89wz847Doh+5OM1lp7lEmokmdqG3mEbI2VLew5grFzH4JENiM5ZDYjdLT/eGzrldsAwsRfA==",
         "headers": {
           "Origin": "2diwkV1+Fcu2mIJ7/oOme6Vek8f6FOV8Jj3fpAMgSkg=",
@@ -1044,7 +1068,7 @@
         "name": "ESPN 2",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCaTpDgCjd7gEKvo+IQGFob48qoau3nqctLq/BAwnnMZ+SklvGxHEQ5CUh/ebyzcoc",
         "type": "CLEARKEY",
-        "icono": "https://static.flow.com.ar/images/8457/CH_LOGO/60/40/0/0/29410352075256.png",
+        "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
         "drm_license_uri": "p+lRwkTG+CLFQY5/ca0IythBUItaquagt1c6iUJ+Lk38xAH3B4XiuVJBHQbIwLd4D5emYlJ5dfJZ/ovJ3Q0o4w==",
         "headers": {
           "Origin": "8B9BDeHPlOmiE9s1KUH4eN0KPea0k3SIOgD/yKRAkaM=",
@@ -1056,7 +1080,7 @@
         "name": "ESPN 3",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRClZkmNYTWd/58ckQfXAPAdclgcYIUHd6KXg2SSwD7s73atoV1CgLgPN+nq2r25iET",
         "type": "CLEARKEY",
-        "icono": "https://static.flow.com.ar/images/8817/CH_LOGO/60/40/0/0/29145259072020.png",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/5/51/ESPN3_Logo.png",
         "drm_license_uri": "GrXWHxwxdyzekjUTddjn/E+au+xyZdWJ6jB5sZ/hDjWzIdwXOd6Wg2BHzFmXWMKeSChWAifm2lge4eUbeZKDEw==",
         "headers": {
           "Origin": "8B9BDeHPlOmiE9s1KUH4eN0KPea0k3SIOgD/yKRAkaM=",
@@ -1068,7 +1092,7 @@
         "name": "ESPN 4",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCFAb7apqLtSlmLOnejCefn5O3UyxEe6v74YTT4lJFKKIibLG9N14F7CYIAeuu2pJr",
         "type": "CLEARKEY",
-        "icono": "https://static.flow.com.ar/images/279/CH_LOGO/60/40/0/0/43362732071132.png",
+        "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/3840px-ESPN_4_logo.svg.png",
         "drm_license_uri": "1QnShi1frntRaHEQazPfSDbJ5MSYQNEU6ccQ2P+yjexgz0e7Yl1z7wWv5zJx/8QMBNe03zbKi/iRGEs4K5AePQ==",
         "headers": {
           "Origin": "8B9BDeHPlOmiE9s1KUH4eN0KPea0k3SIOgD/yKRAkaM=",
@@ -1080,7 +1104,7 @@
         "name": "ESPN 5",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCNY9MEkwypLtVS7ZrbKTgp8lgcYIUHd6KXg2SSwD7s729hIoYvk8umhWYnEyGD00i",
         "type": "CLEARKEY",
-        "icono": "https://static.flow.com.ar/images/8897/CH_LOGO/60/40/0/0/5522598607348.png",
+        "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/1280px-ESPN_5_logo.svg.png",
         "drm_license_uri": "Aad6IYmTR4mIkGjmmupQNheS3Q1HNEaqs8YntYPhws4TbPDGrE7xW4RwYlbjMqoZfAXBgc2YjePie3ox5Y3DtQ==",
         "headers": {
           "Origin": "8B9BDeHPlOmiE9s1KUH4eN0KPea0k3SIOgD/yKRAkaM=",
@@ -1092,7 +1116,7 @@
         "name": "ESPN 6",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCNOtvfVmxD12yqC0Zrj/Mc+8C6bAfpmaSvJdaSPz9jbIOTQFYcN5sD3xruBM8NA5E1Xc+TbFAC/tE3ZrTWuqFVQ==",
         "type": "CLEARKEY",
-        "icono": "https://static.flow.com.ar/images/9019/CH_LOGO/60/40/0/0/15905984073899.png",
+        "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/3840px-ESPN_6_logo.svg.png",
         "drm_license_uri": "qgddUMdAmYwm0Zjx4KRVggvbg92MiwkqyS9ZLmyr1cW7dNSLX/EdR80biWl9E+mE1AZ1tJD3s2QdEtEftFFZLQ==",
         "headers": {
           "Origin": "8B9BDeHPlOmiE9s1KUH4eN0KPea0k3SIOgD/yKRAkaM=",
@@ -1104,8 +1128,57 @@
         "name": "ESPN 7",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCVCnbcFdKR1bwXUY59oNzce8C6bAfpmaSvJdaSPz9jbLekHDDfp+IK5wIqD3VW5Jo1Xc+TbFAC/tE3ZrTWuqFVQ==",
         "type": "CLEARKEY",
-        "icono": "https://static.flow.com.ar/images/9017/CH_LOGO/60/40/0/0/12041360073463.png",
+        "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/3840px-ESPN_7_logo.svg.png",
         "drm_license_uri": "qgddUMdAmYwm0Zjx4KRVggvbg92MiwkqyS9ZLmyr1cW7dNSLX/EdR80biWl9E+mE1AZ1tJD3s2QdEtEftFFZLQ==",
+        "headers": {
+          "Origin": "8B9BDeHPlOmiE9s1KUH4eN0KPea0k3SIOgD/yKRAkaM=",
+          "Referer": "8B9BDeHPlOmiE9s1KUH4eIOJJCljZ4X36FgHxtEh358=",
+          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxIwk6Bs1KAGvxcYO4E11dpsuTxUde2JTGmiJaDQJGByAQ=="
+        }
+      },
+      {
+        "dtv": 1,
+        "name": "ESPN COLOMBIA",
+        "url": "ajcqM77rbgCeU7ES1xOFupgnfXhHsXrTv54Y8p+SOb4st6avd4LY+6NHOFMmQ1P/eaa+XH/k2F0wjU7aZkaeGHkY27Jlkn+tN4ZrMU+VT4s=",
+        "type": "CLEARKEY",
+        "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/1280px-ESPN_wordmark.svg.png",
+        "drm_license_uri": "I2BLyQmCIdoHIUG51his5hINS2kogo4lkJ+083JfTEkzS4zugso23CCBx4WGHi5T4EfFAjqp7mKaqX/PRHvi8w==",
+        "headers": {
+          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxJmo8565b4sx5iGX0OtEOR3uTxUde2JTGmiJaDQJGByAQ==",
+          "Origin": "MuJxd5klPcZog4I76Iy4Q0yfjdhkm2m4zivoXkSnPDg=",
+          "Referer": "MuJxd5klPcZog4I76Iy4Q5MqnQ7c/nWYgd0/TjVFwpw="
+        }
+      },
+      {
+        "name": "ESPN URUGUAY",
+        "url": "RTKtLy45N8SXq2dEoi+b3jy/saCgDpaiJKEVJvTSnmILbKGvo/XbatOllNUArPFvkhhGgTowdGJIjAZ0qxortQ0D4M6uTInqnOESCfAwIZVp45ALkHccw+E8WuN7aDnp",
+        "type": "CLEARKEY",
+        "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/1280px-ESPN_wordmark.svg.png",
+        "drm_license_uri": "67jyCpoZSXIiHxKWNDomgoR/fMhVh7LUQ/E1IsJt9lKSJ4jz4Ja7A5hPDXGN/EFsuoXmZG9oL/onqwH3Dj+xmA==",
+        "headers": {
+          "Origin": "8B9BDeHPlOmiE9s1KUH4eN0KPea0k3SIOgD/yKRAkaM=",
+          "Referer": "8B9BDeHPlOmiE9s1KUH4eIOJJCljZ4X36FgHxtEh358=",
+          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxIwk6Bs1KAGvxcYO4E11dpsuTxUde2JTGmiJaDQJGByAQ=="
+        }
+      },
+      {
+        "name": "ESPN 2 URUGUAY",
+        "url": "RTKtLy45N8SXq2dEoi+b3jy/saCgDpaiJKEVJvTSnmILbKGvo/XbatOllNUArPFvDSRohvmiihBiC154shvIxM0wfP4lCuuDdUuKN0DECPLBzWmualXeQ1rQpP+n411V",
+        "type": "CLEARKEY",
+        "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
+        "drm_license_uri": "lWhzIcqAS19mhTftlwEMeMhrpKwBxWMx5iYrIQraMjXVkHXS1TXllxZlapNnkkkiIoETYefh6QDCCwCGsKvL+Q==",
+        "headers": {
+          "Origin": "8B9BDeHPlOmiE9s1KUH4eN0KPea0k3SIOgD/yKRAkaM=",
+          "Referer": "8B9BDeHPlOmiE9s1KUH4eIOJJCljZ4X36FgHxtEh358=",
+          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxIwk6Bs1KAGvxcYO4E11dpsuTxUde2JTGmiJaDQJGByAQ=="
+        }
+      },
+      {
+        "name": "ESPN 3 URUGUAY",
+        "url": "RTKtLy45N8SXq2dEoi+b3jy/saCgDpaiJKEVJvTSnmJGZeHt2VhJoGFIgx6kp4ecIq6qPEyrTbPguB9hWkUGCyrrMua9pXhIophBkhziHyKW1zLMHqlSTfA/SuzkBb8G",
+        "type": "CLEARKEY",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/5/51/ESPN3_Logo.png",
+        "drm_license_uri": "al1EW5rlnULYVj+Ayr4xB/4KGpDWLxWGg1OBHdu3ay0SdPLGMMJ92fM7HZzQxm4PdD3Z+dAwrLNNug9ZnXEcCQ==",
         "headers": {
           "Origin": "8B9BDeHPlOmiE9s1KUH4eN0KPea0k3SIOgD/yKRAkaM=",
           "Referer": "8B9BDeHPlOmiE9s1KUH4eIOJJCljZ4X36FgHxtEh358=",
@@ -1153,6 +1226,12 @@
           "Referer": "8B9BDeHPlOmiE9s1KUH4eIOJJCljZ4X36FgHxtEh358=",
           "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxIwk6Bs1KAGvxcYO4E11dpsuTxUde2JTGmiJaDQJGByAQ=="
         }
+      },
+      {
+        "name": "Claro Sports",
+        "url": "q6ndaZNK2e7CYUVOP1CrhPZ062x1tfT25jsSIrll9A1ReGqDeQfs5Hk43FW4+vDvBHzm1vU3liAGr8ullzJIJ5hp0KI4+LwDTQmLueRs7iSvpTGqt731+IrCvMVScTCHfdSQxhMXqWrzj9fJ+xBYMw==",
+        "type": "HLS",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/3/30/Claro_Sports_logo.svg"
       },
       {
         "name": "TyC Sports",
@@ -1550,10 +1629,31 @@
       },
       {
         "name": "UFC 🇺🇸",
-        "url": "1D3MVMwXGTivYhUWq3eyuvQ90gKPKsL0xvJOqx04k8IYz3RTj3c3NhN48WSXtGadipH/LhfCkOdBpNmKYIjd9gHLZ/zLs97M3dLzGE7ZJLLR/UBBYjUrEyqMou5mZPy0golB+IiW6oULTf2kcRGz6dK5T03IPPa3CRjIeBD2BGBp45ALkHccw+E8WuN7aDnp",
+        "url": "GGdWt+LZT1BER1Ph+qdMJAXrWIrDy9C9tY4bSP9AM+C2FY1/MzTUsaVgU3YO2I9RipH/LhfCkOdBpNmKYIjd9gHLZ/zLs97M3dLzGE7ZJLLR/UBBYjUrEyqMou5mZPy0golB+IiW6oULTf2kcRGz6dK5T03IPPa3CRjIeBD2BGBp45ALkHccw+E8WuN7aDnp",
         "type": "CLEARKEY",
         "drm_license_uri": "t228teQtib9MMdEQ2fbFz59Ud0jxj7AsKLqRa/GC/QVnN+H9Zbew+YTTO1IZHgk/dMm4Am7gtIPuVXVIGTEgDA==",
         "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/UFC_Logo.svg/1200px-UFC_Logo.svg.png"
+      },
+      {
+        "name": "One UFC",
+        "url": "GGdWt+LZT1BER1Ph+qdMJAXrWIrDy9C9tY4bSP9AM+C2FY1/MzTUsaVgU3YO2I9RBwtlbtbCkIshjriTJv//rQtrjxDaDk1BGxv7befgOGo+t9/DKSFOhRUBAJRxXwUfFxIQDM39a+85FSZqHqKRrPVyyphO6+h0mc+yruL2x0I=",
+        "type": "CLEARKEY",
+        "drm_license_uri": "r36UzlaAA8OCbsdy5yhduqWJgmvWsUWNmtmHde6HfiEYUgc8Xjke4uUVBJPYNj0SdXXx3E/GvF/BtSCFKNLNFQ==",
+        "icono": "https://banner2.cleanpng.com/20180806/pco/807029aa104ef42843f16b4361b8b3de.webp"
+      },
+      {
+        "name": "MLB 🇺🇸",
+        "url": "GGdWt+LZT1BER1Ph+qdMJAXrWIrDy9C9tY4bSP9AM+C2FY1/MzTUsaVgU3YO2I9Ruj8RHKdkYCEZ4xxtP9ta2T2f09isSgSJX9rrU0KRRnwyAzvWldMUoIsrR0u4hbWyoZRFyKxwEGHjPhiNLdzYb/VyyphO6+h0mc+yruL2x0I=",
+        "type": "CLEARKEY",
+        "drm_license_uri": "BR2ZKqnuOWXImK4Hp6SnPtfeDa+suK/nsfgmafqAjQvKwvLJLcczwIbD5OQN7b+6aLgIeaZUgsYwps7rqI676A==",
+        "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Major_League_Baseball_logo.svg/1280px-Major_League_Baseball_logo.svg.png"
+      },
+      {
+        "name": "PFL 🇺🇸",
+        "url": "AEKvJoExbvdFAquGX6YxjgHcH8j/4sAEEFdRiflZ6Ci1KP7qgflddsd8WXmf1iyBU3F/33m+tZauAZlHL0l+iRT9ArCakGHUpAuzbFYVzrz0VZmTY2hB46XYYSfJ1cRGTJBM8DEMbY9A3/TmEVIykpuD+n5Bv78yPvFSAy0BPhU=",
+        "type": "CLEARKEY",
+        "drm_license_uri": "BR2ZKqnuOWXImK4Hp6SnPtfeDa+suK/nsfgmafqAjQvKwvLJLcczwIbD5OQN7b+6aLgIeaZUgsYwps7rqI676A==",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/5/56/Professional_Fighters_League_Primary_Logo.jpg"
       },
       {
         "name": "Rally TV",
@@ -1567,6 +1667,13 @@
         "type": "CLEARKEY",
         "drm_license_uri": "2i4K8L85ffj+zzjS6nDhng==",
         "icono": "https://i.postimg.cc/MHsyq36G/descarga-6.jpg"
+      },
+      {
+        "name": "BEIN Sports 1 🇺🇸",
+        "url": "kxT9Wd0XclULhBeHFhkEFQcMPz7kXZ1uZ3Vmm9vvX+KhDeyANuROprNGXoc6/FMCetn1sCa25/amZzUGM2aaVfcBQVhr3P6FwhIBM8XeBPguEEQnVc615UXHduv6HjJU7Xl0p3enANkaLInEm8cCVRaP32Ak6a0eT3IMF+PnAlg=",
+        "type": "CLEARKEY",
+        "drm_license_uri": "CHfANwpWh1ZXEKkJhkSjzsftcq0HJGAJqXUmqyfUpWXiHr7mIwHR55OvTVVAlUXP4eU2KdvZq2FspJeclHWdvA==",
+        "icono": "https://static.wikia.nocookie.net/logopedia/images/9/94/BE_IN_SPORT_1_HD_2013.jpg"
       }
     ]
   },
@@ -2463,6 +2570,12 @@
         "type": "HLS"
       },
       {
+        "name": "Retro Cartoon",
+        "url": "X2PJqdVItO66x6b3mMbXmOkSdWOzS4eEbxr84QQuN97llSSAkXoWlAqDRlzqetSt8bCfY2X7YA2DbzC6XBkQvlfBDt/DF23O1EYI62sJjlIiE98oXZdic35SrWuDNoQX",
+        "icono": "https://yt3.googleusercontent.com/JPyFFNi9CmdaLt2i7s-uLsjLSru7M1jnv6ZBWxqypEwi-Hrohpb1pq7bXdF8tDDzWX2FoT0u=s900-c-k-c0x00ffffff-no-rj",
+        "type": "HLS"
+      },
+      {
         "name": "Latina Clasicos",
         "url": "/Q/rtwP6Y2j6pp8uES+vGRZpfKcQhKbjzVnT1RSZ9p4VpxUMkOWHiVAK+7nAf223mHOhlTacKiT0VTIY28co9q09lJYBSq6jHTFhJAnwtpoiE98oXZdic35SrWuDNoQX",
         "icono": "https://i.ibb.co/q50cC4c/LOGOS-TV-KIDS-HD.jpg",
@@ -2873,6 +2986,12 @@
         "type": "CLEARKEY",
         "drm_license_uri": "6TDszGD3Ie4OMe8NeHChoVgokxNHTj9+J8RNLa+ZiySVhRah5u2N8B3gNUw3TtPs",
         "icono": "https://i.ibb.co/j80Rjhd/MJzuRAN.png"
+      },
+      {
+        "name": "Telemundo Deportes",
+        "url": "Dh9IVOo/2ayKQhtYOBbaKwEP81JO9LPFuC5NWFJoE1X3h7FcB+CUaDbOou+qK8y6H2SHxN6pnutt2ayOa25vn5P03OVdcH0IebRVgWpS50Yr3aKy8r2C9Zw3iUZXJlhzlCFq0e8DmiWvu0XaV5VzN2hyb1TNkECBDBOrFSv5/jpQQ/Wap3ziwaja/t5KPX1LabriKV8cTmGYZyp/bFs4PnYFOZgBrRBITsHBqhgqnUA=",
+        "type": "HLS",
+        "icono": "https://static.wikia.nocookie.net/logopedia/images/0/0d/Telemundo_Deportes_Logo_%282016-2018%3B_Horizontal%29.png"
       },
       {
         "name": "TELEMUNDO ACCION",
