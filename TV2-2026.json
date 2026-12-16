@@ -1,6 +1,6 @@
 [
   {
-    "name": "🇦🇷 CANALES DE ARGENTINA PLUS1📡",
+    "name": "🇦🇷 CANALES DE ARGENTINA PLUStv4📡",
     "samples": [
       {
         "name": "LUZU TV",
@@ -2032,22 +2032,10 @@
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRC9Z6reUlvuBZfegfL5cbuLOayZQqAHvVQMnfYPHplJAoXcF8TZhPCfx6sgLEV9xgA5FLgOLdmyJMRa8FcrSEHdg==",
         "type": "CLEARKEY",
         "drm_license_uri": "fNEs0i+4ycby0FEldI7IqUQ8QM+76BrjmiplZ8B0Ggy4jdcmQjO7mo6gEYhopi1s3QxEqkme6NdH5LnFDc0+DA==",
-        "icono": "https://static.flow.com.ar/images/9497/CH_LOGO/350/500/0/0/49781180078327.png",
+        "icono": "https://i.ibb.co/HffPThHJ/USA-Network-logo-2016.jpg",
         "headers": {
           "Origin": "8B9BDeHPlOmiE9s1KUH4eN0KPea0k3SIOgD/yKRAkaM=",
           "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxLdyFJzkHTf4Lohik0AYXXB/SSICbceqk7MGwGMN+TJVFCIoiWxxSKciFXQTvPC0eI="
-        }
-      },
-      {
-        "name": "TV+DW",
-        "icono": "https://upload.wikimedia.org/wikipedia/commons/8/8e/DW_%28TV%29_Logo_2012.png",
-        "type": "CLEARKEY",
-        "drm_license_uri": "KEVDt+UJYPn5+Mo/u6az2l3auKetb3dGlp0kBAW+g5KSqSBoOqlgDPsC3kRwhMLLjlRdq80C036pgLM1hfbmRg==",
-        "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCDHim5D8YQxvb2HtMCMkkv+HneH6EOAhhAYgV1kToO6Y=",
-        "headers": {
-          "Origin": "8B9BDeHPlOmiE9s1KUH4eN0KPea0k3SIOgD/yKRAkaM=",
-          "Referer": "8B9BDeHPlOmiE9s1KUH4eIOJJCljZ4X36FgHxtEh358=",
-          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxIwk6Bs1KAGvxcYO4E11dpsuTxUde2JTGmiJaDQJGByAQ=="
         }
       },
       {
@@ -2087,6 +2075,13 @@
         }
       },
       {
+        "name": "A3Cine OPC 2",
+        "url": "zoN8/cvUcuugNfVPpUA0ASfOev4+cYxCKoYNYMxcZ2WVRcIYQMzUlEyhyj5GAmFcKRgkexavcjx1lgeu6UUfAJdts7I7iZYDE5/JIBx5GQcFrG4WvQb6Llv3Y00pCdFvYSQ+HO894+ltf9H8+ziMSuPLJlbfGqlP5VJmjKZE+ug2iHGyvlbzyRZbK+kgqjmW",
+        "type": "CLEARKEY",
+        "drm_license_uri": "7kr33kzooDjXrKIlPiYc7LKJ4KLR5AFHX9ZpdE/rKtcrWREKbTOjXZtTYLMTW/sEmVCnO/PLCU3/c2ZV6HIMSw==",
+        "icono": "https://i.ibb.co/RgWH92w/720x540-1.jpg"
+      },
+      {
         "name": "A3Series",
         "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCKWiWnTXFPGBdyWyg0LRKein0Rn8fNeOYwARjGWUCAjzUqohVcRV0/HC1ker7ox4R",
         "type": "CLEARKEY",
@@ -2097,6 +2092,13 @@
           "Referer": "8B9BDeHPlOmiE9s1KUH4eIOJJCljZ4X36FgHxtEh358=",
           "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxIwk6Bs1KAGvxcYO4E11dpsuTxUde2JTGmiJaDQJGByAQ=="
         }
+      },
+      {
+        "name": "A3 Series Internacional",
+        "url": "zoN8/cvUcuugNfVPpUA0ASfOev4+cYxCKoYNYMxcZ2WVRcIYQMzUlEyhyj5GAmFcKRgkexavcjx1lgeu6UUfAMp1XTDvmVKhao1DQZgHBVMI98bgcrIuSOJTFxeyX5rOkNuv342Cz2QHEUBJwW7SUcxofHn+6Y0tLnBZzbtMJpQ2iHGyvlbzyRZbK+kgqjmW",
+        "type": "CLEARKEY",
+        "drm_license_uri": "SLic+vnGpXtQMa7Nftg/d8l9EIuKpMxMyxrlN0nGge9FXkLVgWmKVZnGdYCyk/J2+K/wlYUUmLtBfXxcRh8BDA==",
+        "icono": "https://fotografias.atresseries.com/clipping/cmsimages02/2018/06/05/00E01BFA-2DBF-41FA-9F70-98F7CFEC835A/96.jpg"
       },
       {
         "name": "ADULT SWIM",
@@ -3908,6 +3910,18 @@
         "type": "CLEARKEY",
         "icono": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Arirang-TV-Logo.svg/960px-Arirang-TV-Logo.svg.png",
         "drm_license_uri": "k0yvgf2Dv82zUQPrPYuE/KUKl8Rgn66/9b47yF7/tVYZxksFOhthbM4eDeIwgCyliaY5TUEN7izGCkTjzH9pyQ==",
+        "headers": {
+          "Origin": "8B9BDeHPlOmiE9s1KUH4eN0KPea0k3SIOgD/yKRAkaM=",
+          "Referer": "8B9BDeHPlOmiE9s1KUH4eIOJJCljZ4X36FgHxtEh358=",
+          "User-Agent": "fBtbDWlh7ztd5ZrKdo3vWpe7Kzq66pqVW6+xDgjvTOD0nJ1BLBrt33DCl8LOUzIVjhUvQDqnYhSK9I2aCEcpVBbUJzoc1I+1wBKxu1rLoxIwk6Bs1KAGvxcYO4E11dpsuTxUde2JTGmiJaDQJGByAQ=="
+        }
+      },
+      {
+        "name": "TV+DW",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/8/8e/DW_%28TV%29_Logo_2012.png",
+        "type": "CLEARKEY",
+        "drm_license_uri": "KEVDt+UJYPn5+Mo/u6az2l3auKetb3dGlp0kBAW+g5KSqSBoOqlgDPsC3kRwhMLLjlRdq80C036pgLM1hfbmRg==",
+        "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRCDHim5D8YQxvb2HtMCMkkv+HneH6EOAhhAYgV1kToO6Y=",
         "headers": {
           "Origin": "8B9BDeHPlOmiE9s1KUH4eN0KPea0k3SIOgD/yKRAkaM=",
           "Referer": "8B9BDeHPlOmiE9s1KUH4eIOJJCljZ4X36FgHxtEh358=",
