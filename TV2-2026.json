@@ -4552,6 +4552,18 @@
         }
       },
       {
+        "name": "MIX1 TV",
+        "url": "https://cdn-flow-balancer.app.flow.com.ar/live/c4eds/MixTV/SA_Live_dash_enc/MixTV.mpd",
+        "type": "CLEARKEY",
+        "icono": "https://i.ibb.co/Fk9KgMvc/mix-tv.png",
+        "drm_license_uri": "kid:ZdcRQ8sYt44XnO6F+FjV3Q,k:JO3bRSGms293cNak8tkH7g",
+        "headers": {
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"
+        }
+      },
+      {
         "name": "TES",
         "url": "PobJhwod/ek+2f0qFQLxPjello0VpSuSIxfztJFZbOobhkQjv98kb5e5yA1V+bLRAqdw987qRfxD5rmWDR04lRxKNLNXz5r1F7HNORzztiJvNHykIgItZn/pfqHAy7vsl3rojb7Z+nb5uyUf55b+dgVq3sx9RSGPfzzz5GPK1Xv1csqYTuvodJnPsq7i9sdC",
         "type": "CLEARKEY",
