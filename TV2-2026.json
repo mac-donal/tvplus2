@@ -1819,7 +1819,7 @@
     "samples": [
       {
         "name": "HBO 1",
-        "url": "HAlPgEKL1WyNks5ffsf7d8OObHa4wmGMv9wRkzclyoIOY9XZ62dOEg/xsuqAAjRC6UrnzXWfToy6URQW5c5ZHrwpK4X8r4mBIzWbIya8snT/X3YlT9O2aqNnt/SFCAYS",
+        "url": "https://edge-mix01-ros.cvattv.com.ar/live/c4eds/HBOHD/SA_Live_dash_enc/HBOHD.mpd",
         "type": "CLEARKEY",
         "drm_license_uri": "fsOz9SIV47JDkAYbBYaNn19Jcq8KJR4ZEMUEZGvxrSW73cmOuJKNxHZbpR2ouEIUR+eTjKAGvsWyzEMrBZEUBA==",
         "icono": "https://i.ibb.co/zfmjcgb/HBO.png",
